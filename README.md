@@ -1,130 +1,197 @@
 # T2I-ReasonBench: Benchmarking Reasoning-Informed Text-to-Image Generation
 
-<a href='https://arxiv.org/abs/2508.17472'><img src='https://img.shields.io/badge/T2I--ReasonBench-Arxiv-red'></a> 
+<a href='https://arxiv.org/abs/2508.17472'><img src='https://img.shields.io/badge/T2I--ReasonBench-Arxiv-red'></a>
+<a href='https://kaiyuesun98.github.io/T2I-ReasonBench-website/'><img src='https://img.shields.io/badge/T2I--ReasonBench-Homepage-blue'></a>
+<a href='https://kaiyuesun98.github.io/T2I-ReasonBench-website/#leaderboard'><img src='https://img.shields.io/badge/T2I--ReasonBench-Leaderboard-orange'></a>
+<a href='https://huggingface.co/datasets/Kaiyue/T2I-ReasonBench-Images'><img src='https://img.shields.io/badge/T2I--ReasonBench-%20Image%20Dataset-yellow'></a>
+<a href='https://huggingface.co/datasets/Kaiyue/T2I-ReasonBench'><img src='https://img.shields.io/badge/T2I--ReasonBench-%20Prompt%20Dataset-brightgreen'></a>
 
+This repository is the official implementation of the paper:
 
-
-This repository is the official implementation of the following paper:
 > **T2I-ReasonBench: Benchmarking Reasoning-Informed Text-to-Image Generation**<br>
-> [Kaiyue Sun](https://scholar.google.com/citations?user=mieuBzUAAAAJ&hl=en)<sup>1</sup>, [Rongyao Fang](https://rongyaofang.github.io/)<sup>2</sup>, [Chengqi Duan](https://scholar.google.com/citations?user=r9qb4ZwAAAAJ&hl=en)<sup>1</sup>, [Xian Liu](https://alvinliu0.github.io/)<sup>2</sup>, [Xihui Liu](https://xh-liu.github.io/)<sup>1</sup><br>
-> ***<sup>1</sup>The University of Hong Kong, <sup>2</sup>The Chinese University of Hong Kong***<br>
+> [Kaiyue Sun](https://scholar.google.com/citations?user=mieuBzUAAAAJ&hl=en)<sup>1</sup>, [Rongyao Fang](https://rongyaofang.github.io/)<sup>2</sup>, [Chengqi Duan](https://gogoduan.github.io/chengqiduan.github.io/)<sup>1</sup>, [Xian Liu](https://alvinliu0.github.io/)<sup>2</sup>, Aoxue Li<sup>3</sup>, [Xihui Liu](https://xh-liu.github.io/)<sup>1</sup><br>
+> <sup>1</sup>The University of Hong Kong, <sup>2</sup>The Chinese University of Hong Kong, <sup>3</sup>Huawei Noah's Ark Lab
 
 ### Table of Contents
-- [Updates](#updates)
 - [Overview](#overview)
-- [Evaluation Results](#evaluation_results)
 - [Prompt Suite](#prompt_suite)
 - [Installation](#installation)
-- [Prepare Evaluation Videos](#prepare_images)
+- [Prepare Evaluation Images](#prepare_images)
 - [MLLM-based Evaluation](#mllm_eval)
 - [Citation](#citation)
 
-<a name="updates"></a>
-## 🚩 Updates
-- :black_square_button: [TODO] Release the human evaluation scores.
-- :black_square_button: [TODO] Release the generated images.
-- ✅ [08/2025] Release the scripts for generating the pipeline prompts.
-- ✅ [08/2025] Release the scripts for generating evaluation question-criterion pairs.
-- ✅ [08/2025] Release the prompt dataset and evaluation scripts for the 4 dimensions.
-  
 <a name="overview"></a>
-## :mega: Overview
+## Overview
 ![teaser](./asset/teaser.png)
-We introduce T2I-ReasonBench, a novel benchmark designed to explore the reasoning border of T2I models.
-T2I-ReasonBench comprises 800 meticulously designed prompts organized into four dimensions: **(1) Idiom Interpretation**, **(2) Textual Image Design**, **(3) Entity-Reasoning**, and **(4) Scientific-Reasoning**. These dimensions challenge models to infer latent meaning, integrate domain knowledge, and resolve contextual ambiguities. To quantify the performance, we introduce a two-stage evaluation framework: a large language model (LLM) generates prompt-specific question-criterion pairs that evaluate if the image includes the essential elements resulting from correct reasoning; a multimodal LLM (MLLM) then scores the generated image against these criteria. 
-Experiments across 14 state-of-the-art T2I models reveal that open-source models exhibit critical limitations in reasoning-informed generation, while proprietary models like GPT-Image-1 demonstrate stronger reasoning and knowledge integration. Our findings underscore the necessity to improve reasoning capabilities in next-generation T2I systems. This work provides a foundational benchmark and evaluation protocol to guide future research towards reasoning-informed T2I synthesis. 
 
-<a name="evaluation_results"></a>
-## :mortar_board: Evaluation Results
-We benchmark 12 publicly available text-to-image generation models and 2 proprietary models including GPT-Image-1 and Gemini-2.0. 
-![teaser](./asset/score.png)
-
+T2I-ReasonBench comprises 900 prompts organized into four dimensions: **(1) Idiom Interpretation**, **(2) Textual Image Design**, **(3) Entity Reasoning**, and **(4) Scientific Reasoning**. We use a two-stage evaluation framework: an LLM generates prompt-specific question-criterion pairs that check whether the image includes the essential elements resulting from correct reasoning; an MLLM then scores the generated image against these criteria.
 
 <a name="prompt_suite"></a>
-## :blue_book: T2I-ReasonBench Prompt Suite
-The T2I-ReasonBench prompt suite includes 800 prompts covering 4 dimensions, each with 200 prompts. 
+## Prompt Suite
+The prompt suite includes 900 prompts (200 / 200 / 200 / 300):
 
-For each dimension, the text prompts used to generate the images are saved in a json file under the ```prompts/``` directory.
+| Dimension | Prompts | Question-criterion pairs | Generated by |
+| --- | --- | --- | --- |
+| Idiom Interpretation | `prompts/idiom_interpretation.json` | `evaluation_qs/evaluation_idiom.json` | GPT-5.1 |
+| Textual Image Design | `prompts/textual_image_design.json` | `evaluation_qs/evaluation_textual_image.json` | GPT-5.1 |
+| Entity Reasoning | `prompts/entity_reasoning.json` | `evaluation_qs/evaluation_entity.json` | Gemini-2.5-Pro |
+| Scientific Reasoning | `prompts/scientific_reasoning.json` | `evaluation_qs/evaluation_scientific.json` | GPT-5.1 |
 
-The prompt-specific question-criterion pairs used to assist the evaluation are saved in the corresponding json file under the ```deepseek_evaluatioin_qs/``` directory.
+Following the paper, the question-criterion pairs are generated with a hybrid LLM strategy: GPT-5.1 for Idiom Interpretation, Textual Image Design, and Scientific Reasoning, and Gemini-2.5-Pro for Entity Reasoning. The LLM-rewritten pipeline prompts are generated with GPT-4o. 
 
 <a name="installation"></a>
-## :hammer: Installation
+## Installation
+For API-based evaluation, only the OpenAI SDK is needed:
+```
+pip install openai
+```
 
-We adopt [Qwen2.5-VL](https://github.com/KaiyueSun98/T2V-CompBench/tree/V2/LLaVA) as our evaluation tool.
-Please set the environment variable manually as follows:
+For the deployed open-source MLLM judges (`Qwen/Qwen3-VL-32B-Thinking` and `Qwen/Qwen3.5-35B-A3B`), the evaluation scripts call a vLLM OpenAI-compatible server. Create the environment:
 ```
-conda create -n qwen python==3.11
-pip install transformers==4.51.3 accelerate
-conda activate qwen
-cd T2I-ReasonBench
+export VENV=/path/on/local/disk/qwen-vllm
+uv venv "$VENV" --python 3.12
+uv pip install --python "$VENV/bin/python" vllm==0.31.0 openai==3.76.1 "huggingface_hub[cli]"
+source "$VENV/bin/activate"
 ```
+If you prefer `pip`, use `python -m venv "$VENV"` and replace the `uv pip install --python "$VENV/bin/python"` command with `"$VENV/bin/pip" install`.
+
+Model weights are downloaded automatically from Hugging Face on first use (~67GB for Qwen3-VL-32B-Thinking and ~72GB for Qwen3.5-35B-A3B in BF16) and cached in the Hugging Face cache (`HF_HOME` can redirect the cache). To pre-download weights or store them on a shared filesystem:
+```
+hf download Qwen/Qwen3-VL-32B-Thinking --local-dir /path/to/models/Qwen3-VL-32B-Thinking
+hf download Qwen/Qwen3.5-35B-A3B --local-dir /path/to/models/Qwen3.5-35B-A3B
+```
+Then serve the local model directory as shown below.
 
 <a name="prepare_images"></a>
-## :sunrise_over_mountains: Prepare Evaluation Images
-
-Generate images of your model using the T2I-ReasonBench prompts provided in the `prompts` directory. Organize them in the following structure for each dimension (using *idiom_interpretation* as an example):
+## Prepare Evaluation Images
+Generate images of your model using the prompts in `prompts/` and organize them per dimension:
 
 ```
 ../images/idiom_interpretation
 ├── 0001.png
 ├── 0002.png
-├── 0003.png
-├── 0004.png
 ...
 └── 0200.png
 ```
 
-
 <a name="mllm_eval"></a>
-## :speech_balloon: MLLM-based Evaluation
+## MLLM-based Evaluation
+The paper uses Gemini-2.5-Pro as the unified MLLM evaluator in Stage 2; the project page additionally reports open-source evaluators Qwen3-VL-32B-Thinking and Qwen3.5-35B-A3B.
 
-### :running: Run the Evaluation Scripts
+Both evaluation modes use the same OpenAI-compatible chat completions client and share `--image_folder`, `--output_path`, `--prompt_json`, `--qs_json`, `--model_name` (the T2I model name), `--judge_model`, `--base_url`, `--api_key`, `--max_workers`, and `--max_tokens`.
 
-The following evaluation scripts have been placed in the `evaluation/Qwen2.5-VL/` directory:
-
-- `eval_idiom.py`
-- `eval_textual_image.py`
-- `eval_entity.py`
-- `eval_scientific.py`
-
-Prepare the image repository path (*e.g.*, "../image/idiom_interpretation") in the argument `--image_folder`. 
-Configure the folder to store the csv result files with the `--output_path` argument, 
-configure the json file containing meta information with the `--qs_json` argument. 
-
-<a name="idiom_interpretation"></a>
-#### :clipboard: Example: Idiom Interpretation
-
-Input the image folder and run the command:
-
+### API-based Evaluation
 ```
-python evaluation/Qwen2.5-VL/eval_idiom.py \
+python evaluation/api_eval/eval_idiom.py \
   --image_folder ../images/idiom_interpretation \
   --output_path csv_result/idiom \
   --prompt_json prompts/idiom_interpretation.json \
-  --qs_json deepseek_evaluation_qs/evaluation_idiom.json \
-  --model_name mymodel
+  --qs_json evaluation_qs/evaluation_idiom.json \
+  --model_name mymodel \
+  --judge_model gemini-2.5-pro \
+  --base_url "$EVAL_API_BASE" \
+  --api_key "$EVAL_API_KEY"
+```
+The other dimensions use `eval_textual_image.py`, `eval_entity.py`, and `eval_scientific.py`.
+
+To evaluate with a locally served open-source judge, point `--base_url` to any OpenAI-compatible endpoint (e.g. vLLM) and set `--judge_model` to its served model name. Client-side request parameters and response parsing are configured in `evaluation/common.py`.
+
+### Deployed Open-Source Model Evaluation
+The open-source judges are served with vLLM's OpenAI-compatible API server, and the evaluation code calls that server through the OpenAI SDK (`chat.completions.create`). Each judge fits on a single 141GB H20 in BF16, so run one model at a time.
+
+#### Step 1: Start the vLLM server
+After activating the environment above, start the server for the judge you want to evaluate:
+
+Qwen3-VL-32B-Thinking (thinking enabled):
+```
+vllm serve /path/to/models/Qwen3-VL-32B-Thinking \
+  --served-model-name Qwen3-VL-32B-Thinking \
+  --host 127.0.0.1 --port 8000 \
+  --dtype bfloat16 --max-model-len 16384 \
+  --gpu-memory-utilization 0.86 --max-num-seqs 16 \
+  --reasoning-parser qwen3 --disable-custom-all-reduce --enforce-eager
 ```
 
-The conversations with the MLLM will be saved in a CSV file: `csv_result/idiom/mymodel.csv`. 
+Qwen3.5-35B-A3B (thinking disabled):
+```
+vllm serve /path/to/models/Qwen3.5-35B-A3B \
+  --served-model-name Qwen3.5-35B-A3B \
+  --host 127.0.0.1 --port 8000 \
+  --dtype bfloat16 --max-model-len 16384 \
+  --gpu-memory-utilization 0.90 --max-num-seqs 64 \
+  --default-chat-template-kwargs '{"enable_thinking": false}' \
+  --disable-custom-all-reduce --enforce-eager
+```
+Keep the server running and wait until it is ready. You can check readiness with:
+```
+curl http://127.0.0.1:8000/v1/models
+```
 
-The image id and prompt for each text-image pair will be recorded in the columns named of "id" and "prompt". 
+#### Step 2: Run the evaluation
+Open another terminal, activate the same environment, and run the evaluation from the repository root. For example, evaluate Textual Image Design with Qwen3-VL-32B-Thinking:
+```
+python evaluation/vl_eval/eval_textual_image.py \
+  --image_folder ../images/textual_image_design \
+  --output_path csv_result/textual_image \
+  --prompt_json prompts/textual_image_design.json \
+  --qs_json evaluation_qs/evaluation_textual_image.json \
+  --model_name mymodel \
+  --judge_model Qwen3-VL-32B-Thinking \
+  --base_url http://127.0.0.1:8000/v1 \
+  --api_key EMPTY
+```
+To evaluate the other dimensions, use the corresponding entry script and image folder (the prompt JSON, question-criterion JSON, and output folder defaults are loaded automatically when `--prompt_json`, `--qs_json`, and `--output_path` are omitted):
 
-The reasoning accuracy score and image quality score will be saved in the last two columns for Idiom Interpretation and Textual Image Design.
+| Dimension | Entry script | Image folder example | Default output |
+| --- | --- | --- | --- |
+| Idiom Interpretation | `evaluation/vl_eval/eval_idiom.py` | `../images/idiom_interpretation` | `csv_result/idiom` |
+| Textual Image Design | `evaluation/vl_eval/eval_textual_image.py` | `../images/textual_image_design` | `csv_result/textual_image` |
+| Entity Reasoning | `evaluation/vl_eval/eval_entity.py` | `../images/entity_reasoning` | `csv_result/entity` |
+| Scientific Reasoning | `evaluation/vl_eval/eval_scientific.py` | `../images/scientific_reasoning` | `csv_result/scientific` |
 
-The scores for reasoning evaluation, other details evaluation and image quality evaluation will be saved in the last three columns for Entity and Scientific-Reasoning.
+For example, Idiom Interpretation with Qwen3-VL-32B-Thinking can be run with only the required arguments:
+```
+python evaluation/vl_eval/eval_idiom.py \
+  --image_folder ../images/idiom_interpretation \
+  --model_name mymodel \
+  --judge_model Qwen3-VL-32B-Thinking
+```
 
-The final scores (Reasoning Accuracy and Image Quality) of the model will be printed in the last line of this CSV file.
+To use Qwen3.5-35B-A3B, stop the Qwen3-VL server, start the Qwen3.5 server above, and set `--judge_model Qwen3.5-35B-A3B`:
+```
+python evaluation/vl_eval/eval_textual_image.py \
+  --image_folder ../images/textual_image_design \
+  --model_name mymodel \
+  --judge_model Qwen3.5-35B-A3B \
+  --base_url http://127.0.0.1:8000/v1 \
+  --api_key EMPTY
+```
 
+Arguments:
+- `--judge_model`: served model name; must match `--served-model-name` of the vLLM server (default: `Qwen3-VL-32B-Thinking`; `JUDGE_MODEL` overrides).
+- `--base_url`: OpenAI-compatible endpoint; default `$REASONBENCH_JUDGE_URL`, `$JUDGE_URL`, or `http://127.0.0.1:8000/v1`.
+- `--api_key`: default `$JUDGE_API_KEY` or `EMPTY`.
+- `--max_tokens`: defaults to 8192 for Qwen3-VL-32B-Thinking and 4096 for Qwen3.5-35B-A3B.
+- `--max_workers`: defaults to `$MAX_THREADS`, or 4 for Qwen3-VL-32B-Thinking and 6 for Qwen3.5-35B-A3B.
+
+Requests use `chat.completions.create` with `temperature=0`, `stream=False`, and model-specific timeouts (600s for Qwen3-VL-32B-Thinking with thinking enabled, 180s for Qwen3.5-35B-A3B with `chat_template_kwargs={"enable_thinking": false}`); responses must finish with `finish_reason="stop"`, and thinking blocks are stripped before score parsing. These Qwen call settings are configured in `evaluation/vl_eval/qwen_vllm.py`, and score parsing/validation is in `evaluation/common.py`. The four dimension entry scripts are `evaluation/vl_eval/eval_{idiom,textual_image,entity,scientific}.py`; use the corresponding image folder, prompt JSON, and question-criterion JSON from the tables above.
+
+The conversations with the MLLM are saved in `csv_result/<dimension>/<model_name>.csv`, with `id` and `prompt` columns for each text-image pair. The last columns hold the component scores and weighted score:
+
+- Idiom Interpretation: `0.9 R + 0.1 Q`
+- Textual Image Design: `0.7 R + 0.2 T + 0.1 Q`
+- Entity & Scientific Reasoning: `0.7 R + 0.2 D + 0.1 Q`
+
+The final scores are printed on the last line of the CSV file.
 
 <a name="citation"></a>
-## :black_nib: Citation
-If you find T2I-ReasonBench useful for your research, please cite our paper. :)
+## Citation
 ```
-@article{sun2025t2i,
-  title={T2I-ReasonBench: Benchmarking Reasoning-Informed Text-to-Image Generation},
-  author={Sun, Kaiyue and Fang, Rongyao and Duan, Chengqi and Liu, Xian and Liu, Xihui},
-  journal={arXiv preprint arXiv:2508.17472},
-  year={2025}
+@inproceedings{sun2026t2ireasonbench,
+  title = {T2I-ReasonBench: Benchmarking Reasoning-Informed Text-to-Image Generation},
+  author = {Sun, Kaiyue and Fang, Rongyao and Duan, Chengqi and Liu, Xian and Li, Aoxue and Liu, Xihui},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
+  year = {2026},
+  url = {https://arxiv.org/abs/2508.17472}
 }
 ```

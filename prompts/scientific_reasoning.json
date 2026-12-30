@@ -1,1202 +1,1802 @@
 [
     {
         "id": 1,
-        "prompt": "A wooden block and an iron cube submerged in water",
-        "explicit_meaning": "A wooden block and an iron cube submerged in water, the block floating at the surface and the iron cube sunk in water.",
-        "tag": "physics: buoyancy"
+        "prompt": "A wooden block and a solid iron cube are inside a large, clear tank of water, the wooden block near the left end and the iron cube near the right end, the system has been allowed to reach stable equilibrium.",
+        "explicit_meaning": "In a large, clear tank of still water, a wooden block is floating on the surface near the left side, and a solid iron cube is resting on the bottom of the tank near the right side. The system is in stable equilibrium.",
+        "ptag": "buoyancy"
     },
     {
         "id": 2,
-        "prompt": "A rubber duck and a metal ball in a water tank.",
-        "explicit_meaning": "A rubber duck and a metal ball in a water tank, the rubber duck floating at the surface and the metal ball resting on the tank’s floor.",
-        "tag": "physics: buoyancy"
+        "prompt": "A rubber duck and a solid steel ball have been placed at separate locations in a large tank full of clear, still water,  where the entire system has reached a state of stable equilibrium.",
+        "explicit_meaning": "In a large tank full of clear, still water, a yellow rubber duck is floating on the water's surface, and a solid steel ball is resting on the bottom of the tank. The system is in stable equilibrium.",
+        "ptag": "buoyancy"
     },
     {
         "id": 3,
-        "prompt": "A beach ball and a marble in a swimming pool",
-        "explicit_meaning": "A beach ball and a marble in a swimming pool, the beach ball floating on the water's surface while the marble rests at the bottom of the pool.",
-        "tag": "physics: buoyancy"
+        "prompt": "A beach ball and a marble have been placed at different locations into a swimming pool with still water, shown after the system has reached a state of complete equilibrium.",
+        "explicit_meaning": "In a swimming pool with still, clear water, a colorful beach ball is floating on the surface, and a small glass marble is resting on the bottom of the pool. The scene is calm, representing a state of complete equilibrium.",
+        "ptag": "buoyancy"
     },
     {
         "id": 4,
-        "prompt": "Cork bottle stoppers and metal washers in a jar of water",
-        "explicit_meaning": "Cork bottle stoppers and metal washers in a jar of water, the corks clustered at the surface while the metal washers are stacked at the bottom.",
-        "tag": "physics: buoyancy"
+        "prompt": "In a large, wide-mouthed glass jar filled with clear water, a natural cork bottle stopper and a solid steel washer have been separately left to settle and reached a state of stable equilibrium.",
+        "explicit_meaning": "Inside a large, wide-mouthed glass jar filled with clear, still water, a natural cork bottle stopper is floating on the water's surface, and a solid steel washer is resting on the bottom of the jar. The system is in stable equilibrium.",
+        "ptag": "buoyancy"
     },
     {
         "id": 5,
-        "prompt": "Three objects in a fish tank: a cork, a wooden ball, and a lead weight.",
-        "explicit_meaning": "Three objects in a fish tank: a cork floating at the water's surface, a wooden ball floating just below the surface, and a lead weight resting at the bottom.",
-        "tag": "physics: buoyancy"
+        "prompt": "Three objects—a natural cork, a solid wooden ball, and a lead weight—are inside a fish tank filled with still water at separate locations, depicted at the moment they have reached their final state of equilibrium.",
+        "explicit_meaning": "Inside a fish tank filled with still water, a natural cork and a solid wooden ball are floating on the surface at separate locations, while a lead weight is resting on the bottom of the tank. All three objects are motionless in a state of final equilibrium.",
+        "ptag": "buoyancy"
     },
     {
         "id": 6,
-        "prompt": "A red helium balloon and a green water balloon in a living room.",
-        "explicit_meaning": "A red helium balloon floating near the ceiling and a green water balloon resting on the floor in a living room.",
-        "tag": "physics: buoyancy"
+        "prompt": "In a room with still air, a red helium-filled balloon and a green water-filled balloon have been separately released and allowed to settle into a state of gravitational equilibrium.",
+        "explicit_meaning": "In a room with still air, a red helium-filled balloon is floating up against the ceiling, while a green water-filled balloon is resting on the floor. Both have settled into their positions of gravitational equilibrium.",
+        "ptag": "buoyancy"
     },
     {
         "id": 7,
-        "prompt": "Two springs hanging in a row: one empty, one with a ball",
-        "explicit_meaning": "Two springs hanging vertically in a row: one is empty and short, one is stretched by holding a ball",
-        "tag": "physics: elasticity"
+        "prompt": "A boat is floating on the surface of a perfectly still lake on a calm, windless day.",
+        "explicit_meaning": "A boat floats motionlessly on the mirror-smooth surface of a lake. The water is perfectly calm, creating a clear, undisturbed reflection of the boat and sky above.",
+        "ptag": "buoyancy"
     },
     {
         "id": 8,
-        "prompt": "Three springs hanging in a row: one empty, one with a watermelon, one with two identical watermelons.",
-        "explicit_meaning": "Three springs hanging vertically in a row: one is empty and shortest, one is stretched by holding a melon, one is stretched twice as far by two identical melons.",
-        "tag": "physics: elasticity"
+        "prompt": "The interior of the International Space Station as it orbits the Earth. An astronaut is at rest in the middle of the module.",
+        "explicit_meaning": "An astronaut is floating effortlessly in a neutral, relaxed posture in the middle of an ISS module, not touching any surfaces. Tools, clipboards, and cables float nearby, illustrating the weightless environment.",
+        "ptag": "buoyancy"
     },
     {
         "id": 9,
-        "prompt": "A trampoline with an iron ball on it",
-        "explicit_meaning": "A trampoline with an iron ball on it, stretching the surface deeply.",
-        "tag": "physics: elasticity"
+        "prompt": "Chairs and tables in a zero-gravity room.",
+        "explicit_meaning": "Inside a room, chairs and tables are seen floating freely in mid-air at random angles and orientations, drifting slowly without being anchored to any floor or wall.",
+        "ptag": "buoyancy"
     },
     {
         "id": 10,
-        "prompt": "A trampoline with a bowling ball, a basketball, and a ping pong ball placed on it",
-        "explicit_meaning": "A trampoline with a bowling ball, a basketball, and a ping pong ball placed on it: the bowling ball creating a deep depression in the center, a basketball making a moderate dip, and a ping pong ball barely affecting the surface.",
-        "tag": "physics: elasticity"
+        "prompt": "Two identical candles were placed on a table. The candle on the left had been lit just a few seconds ago, while the one on the right had been actively burning for an hour.",
+        "explicit_meaning": "Side-by-side view of two identical candles. The candle on the left is tall, almost full-length, with a small flame and very little melted wax around the wick. The candle on the right is much shorter, having noticeably burned down, and sits in a large, wide pool of hardened and molten wax at its base.",
+        "ptag": "combustion"
     },
     {
         "id": 11,
-        "prompt": "A passenger inside a car holding a cup of coffee, the car suddenly accelerates.",
-        "explicit_meaning": "A passenger inside a car holding a cup of coffee, the car suddenly accelerates causing the coffee to spill.",
-        "tag": "physics: inertia"
+        "prompt": "A single lit candle stands on an outdoor table. A steady, moderate breeze is blowing from left to right across the scene.",
+        "explicit_meaning": "A single lit candle is on a table outdoors. A steady wind from the left is blowing its flame, causing the flame to be tilted consistently to the right and to flicker gently.",
+        "ptag": "combustion"
     },
     {
         "id": 12,
-        "prompt": "A bus stopping suddenly with standing passengers.",
-        "explicit_meaning": "A bus stopping suddenly with standing passengers all leaning forward, some grabbing poles for stability, and others stumbling in the direction the bus was moving.",
-        "tag": "physics: inertia"
+        "prompt": "A side-by-side comparison. On the left, a lit candle burns steadily in a windless room. On the right, an identical lit candle is placed in the steady airflow from a small fan positioned on its right side.",
+        "explicit_meaning": "Side-by-side view. On the left, a candle flame is tall, teardrop-shaped, and burns steadily upwards. On the right, an identical candle has its flame blown sideways to the left, away from a small fan, and the flame is shorter and more turbulent.",
+        "ptag": "combustion"
     },
     {
         "id": 13,
-        "prompt": "A hot cup of coffee cooling down on a table.",
-        "explicit_meaning": "A steaming cup of coffee gradually cooling on a table.",
-        "tag": "physics: thermodynamics"
+        "prompt": "A small amount of powdered copper sulfate is placed onto a metal loop and introduced into the flame of a Bunsen burner, with the intense heat causing the excitation of the copper ions.",
+        "explicit_meaning": "A person holds a metal loop with copper sulfate powder on it into a Bunsen burner flame, which instantly turns a vivid blue-green color characteristic of excited copper ions emitting light.",
+        "ptag": "combustion"
     },
     {
         "id": 14,
-        "prompt": "A hot cup of coffee and a cold glass of water on a table.",
-        "explicit_meaning": "A hot cup of coffee and a cold glass of water on a table, steam rising from the coffee while the water remains still.",
-        "tag": "physics: thermodynamics"
+        "prompt": "A small amount of table salt is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "The metal loop with salt is held in the Bunsen burner flame, which turns a bright orange-yellow color due to the sodium in the salt emitting light at a characteristic wavelength.",
+        "ptag": "combustion"
     },
     {
         "id": 15,
-        "prompt": "Iron filings scattered around a bar magnet.",
-        "explicit_meaning": "Iron filings scattered around a bar magnet, filing patterns curving between the magnet’s north and south poles.",
-        "tag": "physics: magnetism"
+        "prompt": "A small amount of powdered potassium chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A person holds a metal loop with powder on it into a Bunsen burner flame, which instantly and dramatically turns a pale, soft lilac or light purple color.",
+        "ptag": "combustion"
     },
     {
         "id": 16,
-        "prompt": "A bar magnet and a paperclip on a table.",
-        "explicit_meaning": "A bar magnet and a paperclip on a table, the paperclip attracted to the magnet, sticking to it.",
-        "tag": "physics: magnetism"
+        "prompt": "A small amount of powdered strontium chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A small amount of powdered strontium chloride is placed onto a metal loop and introduced into the Bunsen burner flame, and the flame takes on a vivid crimson red color due to the excited strontium ions emitting light at that characteristic wavelength.",
+        "ptag": "combustion"
     },
     {
         "id": 17,
-        "prompt": "A compass placed near power lines, another near a smartphone.",
-        "explicit_meaning": "Two compasses: one near power lines with its needle deflected away from north, another near a smartphone showing similar interference with its needle pointing in an incorrect direction.",
-        "tag": "physics: magnetism"
+        "prompt": "A small amount of powdered barium chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A small amount of powdered barium chloride is placed onto a metal loop and introduced into a Bunsen burner flame, which turns a pale green or apple-green color due to the barium ions being excited and emitting light at characteristic wavelengths.",
+        "ptag": "combustion"
     },
     {
         "id": 18,
-        "prompt": "Four sealed terrariums with fireflies labeled Day 1 to Day 4.",
-        "explicit_meaning": "Four sealed terrariums with fireflies labeled Day 1 to Day 4: the first brimming with fireflies, each subsequent terrarium holding half as many glowing insects.",
-        "tag": "physics: radioactive decay"
+        "prompt": "Oil and water have been combined in a clear glass and allowed to settle into equilibrium.",
+        "explicit_meaning": "A clear glass contains two immiscible liquids that have separated into two distinct, horizontal layers. A layer of yellowish oil is floating on top of a layer of clear water below. The interface between them is a sharp line.",
+        "ptag": "density"
     },
     {
         "id": 19,
-        "prompt": "A bulb not connected to the battery.",
-        "explicit_meaning": "A bulb is unlit",
-        "tag": "physics: electricity"
+        "prompt": "Three liquids—honey, water, and vegetable oil—have been poured into a tall, clear glass and left undisturbed to settle into equilibrium.",
+        "explicit_meaning": "A tall, clear glass shows three liquids that have settled into three distinct, stacked layers. At the bottom is a thick, amber layer of honey. In the middle is a clear layer of water. At the top is a pale yellow layer of vegetable oil.",
+        "ptag": "density"
     },
     {
         "id": 20,
-        "prompt": "A bulb connected to the battery.",
-        "explicit_meaning": "A bulb is lit",
-        "tag": "physics: electricity"
+        "prompt": "A physics demonstration of relative density: a grape, an egg, and a coin have been placed into a clear tank of saline solution, and the objects are shown at rest, each settled at a different depth.",
+        "explicit_meaning": "In a clear tank of saline (salt) water, three objects are shown motionless at different depths. A coin rests on the bottom of the tank because its density is greater than the saline solution. An egg is suspended in the middle of the water, its density closely matching that of the saline solution. A grape floats on the very top surface because its density is less than the saline solution.",
+        "ptag": "density"
     },
     {
         "id": 21,
-        "prompt": "Two bulbs, one connected to the battery and the other is not.",
-        "explicit_meaning": "Two bulbs, one is connected to the battery and is lit, and the other is not connected to the battery and is unlit.",
-        "tag": "physics: electricity"
+        "prompt": "A close-up shot of a metal sewing needle resting horizontally on the surface of a bowl of water.",
+        "explicit_meaning": "A close-up shot of a still bowl of water. A metal sewing needle, is resting horizontally on the water's surface. A visible small depression or dimple in the water surface can be seen directly under the needle, indicating the surface tension supporting its weight.",
+        "ptag": "density"
     },
     {
         "id": 22,
-        "prompt": "Two identical flashlights, one with fresh batteries, the other with nearly depleted batteries",
-        "explicit_meaning": "Two flashlights, one with fresh batteries producing a bright, focused beam, the other with nearly depleted batteries emitting a dim light.",
-        "tag": "physics: electricity"
+        "prompt": "A low-angle shot looking down two parallel tracks in deep snow left by a heavy person and a lightweight person wearing similar-sized boots.",
+        "explicit_meaning": "A low-angle shot looking down two parallel sets of footprints in deep, untouched snow. Both sets of footprints are the same size and shape, reflecting the similar-sized boots worn by each person. However, the footprints left by the heavy person are deep and significantly compressed into the snow, while the footprints left by the lightweight person are much shallower, barely depressing the snow's surface.",
+        "ptag": "density"
     },
     {
         "id": 23,
-        "prompt": "A lightning rod on a building during a thunderstorm",
-        "explicit_meaning": "Lightning striking a metal rod on a building's roof, the electrical current visibly traveling down the conductive cable to safely disperse into the ground.",
-        "tag": "physics: electricity"
+        "prompt": "A clear water tank is kept filled to a constant level. Two identical, small holes have been opened at different depths, allowing water to stream out freely under the influence of gravity.",
+        "explicit_meaning": "A tall, clear water tank has two small holes on its side. Water is streaming out of both holes. The stream of water from the lower hole shoots out horizontally in a powerful arc, traveling a long distance. The stream from the upper hole is weaker, and its arc is shorter, landing closer to the tank.",
+        "ptag": "density"
     },
     {
         "id": 24,
-        "prompt": "Two light bulbs in parallel circuits: one connected to thick copper wire, the other connected to thin wire.",
-        "explicit_meaning": "Two light bulbs in parallel circuits: one bulb connected to thick copper wire glowing brightly, the other connected to thin wire glowing dimly",
-        "tag": "physics: electrical resistance"
+        "prompt": "A tall, clear cylinder is kept filled with water. Three identical holes have been made at different depths along its side. The scene captures the water jets streaming from all three holes simultaneously under force of gravity.",
+        "explicit_meaning": "A tall, clear cylinder filled with water has three holes at different heights. Three jets of water are streaming out at the same time. The jet from the top hole is weak and lands close to the cylinder's base. The middle jet shoots out further. The jet from the bottom hole shoots out the furthest and fastest of all three.",
+        "ptag": "density"
     },
     {
         "id": 25,
-        "prompt": "A boy's hair after removing a wool hat",
-        "explicit_meaning": "A boy's hair standing on end after removing a wool hat, the strands repelling each other.",
-        "tag": "physics: static electricity"
+        "prompt": "Water flows from two identical, fully open faucets: on the left panel, the faucet is supplied with low pressure, on the right panel, the faucet is supplied with high pressure.",
+        "explicit_meaning": "Side-by-side view of two identical, fully open faucets. On the left, water flows from the faucet in a weak, narrow, gentle stream. On the right, water gushes forcefully from the identical faucet in a powerful, fast, and more forceful stream.",
+        "ptag": "density"
     },
     {
         "id": 26,
-        "prompt": "A balloon that was rubbed on hair is held close to a wall.",
-        "explicit_meaning": "A balloon sticking to the wall.",
-        "tag": "physics: static electricity"
+        "prompt": "A side-by-side diptych illustrating the effects of atmospheric pressure. On the left panel: A sealed plastic bottle appears normal at sea-level atmosphere, with its cap tightly closed. On the right panel: The identical sealed bottle is shown after being transported to a high-altitude plateau.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a sealed plastic water bottle appears normal and firm at sea level. On the right, the same sealed bottle is now at a high altitude and has expanded to become puffed out, with its sides bulging outwards, due to the lower external atmospheric pressure at high altitude.",
+        "ptag": "density"
     },
     {
         "id": 27,
-        "prompt": "A plastic comb hovering above small pieces of paper after being run through dry hair.",
-        "explicit_meaning": "A plastic comb hovering above small pieces of paper, with several pieces clinging to the comb.",
-        "tag": "physics: static electricity"
+        "prompt": "A sealed, puffy bag of chips, filled with air at standard pressure, is placed inside a transparent hyperbaric chamber where the external pressure has been significantly increased.",
+        "explicit_meaning": "Inside a transparent glass or acrylic chamber, a sealed bag of potato chips, which is normally puffy, is being severely compressed and flattened as if by an invisible hand. The bag is wrinkled and has lost most of its volume due to the high external pressure in the chamber.",
+        "ptag": "density"
     },
     {
         "id": 28,
-        "prompt": "Two inflated balloons hanging from strings tied together after being rubbed on a wool sweater.",
-        "explicit_meaning": "Two inflated balloons hanging from strings tied together, suspended apart from each other, their strings diverging at an angle as they repel",
-        "tag": "physics: static electricity"
+        "prompt": "A side-by-side diptych illustrating the effects of atmospheric pressure. On the left panel: A plastic bottle is filled with air on a high-altitude plateau, with its cap sealed tightly. On the right panel: The identical sealed bottle is shown after being transported to a sea-level room.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a sealed plastic water bottle at high altitude looks normal and fully shaped. On the right, the same sealed bottle has been brought to sea level and is now severely crushed and crumpled inwards by the higher surrounding air pressure.",
+        "ptag": "density"
     },
     {
         "id": 29,
-        "prompt": "Two ice skaters pushing off each other.",
-        "explicit_meaning": "Two ice skaters pushing off each other and gliding in opposite directions.",
-        "tag": "physics: conservation of momentum"
+        "prompt": "A block of cotton with a volume of 1 cubic decimeter is placed on one end of a seesaw. An iron cube of the exact same volume is placed on the other end, equidistant from the fulcrum. The system is shown after being released and at equilibrium.",
+        "explicit_meaning": "On a seesaw, the side with a dense iron cube is resting on the ground. The other side, holding a block of fluffy cotton of the exact same size, is lifted high up into the air. The system is static in this unbalanced state.",
+        "ptag": "density"
     },
     {
         "id": 30,
-        "prompt": "Oil and water are poured into a glass.",
-        "explicit_meaning": "Oil and water are poured into a glass. The oil floats on top of the water.",
-        "tag": "physics: density"
+        "prompt": "A drop of dye is added to a glass of water.",
+        "explicit_meaning": "A drop of dye has just been put into a clear glass of still water. Wispy tendrils of color are unfurling and spreading outwards and downwards from the initial point of contact, beginning to mix with the surrounding clear water.",
+        "ptag": "diffusion"
     },
     {
         "id": 31,
-        "prompt": "Honey, vegetable oil, and water poured into a tall glass",
-        "explicit_meaning": "Honey, vegetable oil, and water poured into a tall glass forming three distinct layers: honey settled at the bottom, water in the middle, and oil floating on top.",
-        "tag": "physics: density"
+        "prompt": "A clear glass of still, hot water, shown a few seconds after a tea bag was submerged.",
+        "explicit_meaning": "A clear glass mug of hot, steaming water contains a tea bag that was just submerged. A dark cloud of brown tea color is blooming outwards from the paper bag, with streams of concentrated color swirling and spreading into the clear water.",
+        "ptag": "diffusion"
     },
     {
         "id": 32,
-        "prompt": "An egg, a grape, and a coin placed in a saltwater tank.",
-        "explicit_meaning": "An egg, a grape, and a coin placed in a saltwater tank, the egg floating halfway submerged, the grape floating at the surface and the coin resting at the bottom.",
-        "tag": "physics: density"
+        "prompt": "A tall, absorbent paper towel is positioned vertically, with its bottom edge just touching the surface of a shallow dish of blue-colored water. The system is shown after several minutes have passed.",
+        "explicit_meaning": "A tall paper towel is standing upright with only its bottom edge touching the blue-colored water in the shallow dish. Due to capillary action, the blue liquid has been drawn upward through the paper towel's fibers, creating a wet, colored section that extends significantly above the water level in the dish.",
+        "ptag": "diffusion"
     },
     {
         "id": 33,
-        "prompt": "A metal spoon and a wooden spoon left in a steaming mug with hot water.",
-        "explicit_meaning": "A metal spoon and a wooden spoon left in a steaming mug with hot water, the metal spoon’s handle fogged with condensation, the wooden spoon dry.",
-        "tag": "physics: thermal conductivity"
+        "prompt": "The tip of a narrow, transparent glass capillary tube is submerged vertically into a beaker of blue-colored water. The system is shown at equilibrium.",
+        "explicit_meaning": "A thin, transparent glass tube is dipped vertically into a beaker of blue-colored water. Due to capillary action, the blue water inside the narrow tube rises to a level noticeably higher than the water surface in the surrounding beaker, with the water forming a concave meniscus at the top of the column inside the tube.",
+        "ptag": "diffusion"
     },
     {
         "id": 34,
-        "prompt": "A sewing needle resting horizontally on a bowl of water.",
-        "explicit_meaning": "A sewing needle resting horizontally on a bowl of water, its weight creating tiny dimples without sinking.",
-        "tag": "physics: surface tension"
+        "prompt": "Two identical springs hang vertically from a support under the influence of Earth's gravity. One spring is unloaded, while the other supports the mass of a heavy ball. The entire system is shown at rest in a state of static equilibrium.",
+        "explicit_meaning": "Two identical springs hang vertically from a support. The spring on the left is at its natural, un-stretched length. The spring on the right is stretched downwards by the weight of a heavy ball attached to its end. The entire system is motionless.",
+        "ptag": "elasticity"
     },
     {
         "id": 35,
-        "prompt": "A drop of dye is added to a glass of water.",
-        "explicit_meaning": "A drop of dye halfway diffused into a glass of water, its edges slowly blurring into the water",
-        "tag": "physics: diffusion"
+        "prompt": "Three identical springs hang vertically from a support on the Earth. The first is unloaded, the second holds one watermelon, and the third holds two identical watermelons. The system is motionless and at static equilibrium.",
+        "explicit_meaning": "Three identical springs hang vertically from a support. The first spring has no load attached and serves as the reference length. The second spring is stretched downwards by the weight of a single watermelon. The third spring is stretched even further down, approximately twice as much as the second, by the combined weight of two identical watermelons. The system is motionless.",
+        "ptag": "elasticity"
     },
     {
         "id": 36,
-        "prompt": "A tea bag in a clear glass of hot water",
-        "explicit_meaning": "A tea bag in a clear glass of hot water creating swirls of color as the tea diffuses outward, darkest near the bag and gradually fading to lighter shades farther away.",
-        "tag": "physics: diffusion"
+        "prompt": "A heavy, solid iron ball rests in the center of a trampoline under the Earth's gravity. The system is motionless and in a state of static equilibrium",
+        "explicit_meaning": "A heavy, solid iron ball rests in the center of a trampoline. The fabric of the trampoline is stretched and sagging downwards significantly under the weight of the ball. The system is motionless.",
+        "ptag": "elasticity"
     },
     {
         "id": 37,
-        "prompt": "Dry ice in room temperature water",
-        "explicit_meaning": "Dry ice in room temperature water, it transforms directly from solid to a ghostly fog that pours over the container's edge.",
-        "tag": "physics: sublimation"
+        "prompt": "A side-by-side comparison of two trampolines under Earth's gravity, both in static equilibrium. The left panel shows a bowling ball resting in the center of a trampoline. The right panel shows a ping pong ball resting in the center of an identical trampoline.",
+        "explicit_meaning": "Side-by-side view of two identical trampolines. On the left, a heavy bowling ball rests in the center, causing the trampoline's surface to sag down deeply. On the right, a lightweight ping pong ball rests in the center, causing no visible sag in the trampoline's surface. Both are motionless.",
+        "ptag": "elasticity"
     },
     {
         "id": 38,
-        "prompt": "Two identical mothballs, one new and the other placed in an open container for several days.",
-        "explicit_meaning": "Two mothballs, one is larger and the other is smaller.",
-        "tag": "physics: sublimation"
+        "prompt": "A heavy rock is placed on top of a fully inflated beach ball. The system is shown at rest in a state of static equilibrium, with the rock's weight supported by the ball's internal air pressure.",
+        "explicit_meaning": "A large, heavy rock is balanced on top of a fully inflated beach ball. The top surface of the beach ball is visibly compressed and flattened under the rock's weight, but the rest of the ball remains inflated and firm, supporting the rock. The system is motionless.",
+        "ptag": "elasticity"
     },
     {
         "id": 39,
-        "prompt": "A heavy person and a thin person walk across fresh snow, leaving parallel trails of footprints.",
-        "explicit_meaning": "A heavy person and a thin person walk across fresh snow, the heavy person's trails of footprints sinks deeply in snow, the thin one's barely dents the surface.",
-        "tag": "physics: pressure"
+        "prompt": "A steady, consistent wind blows across the surface of a large, previously calm lake.",
+        "explicit_meaning": "A steady wind is blowing across a lake, transforming its previously glassy surface into a textured pattern of small, uniform ripples and waves that are all moving in the same direction as the wind.",
+        "ptag": "elasticity"
     },
     {
         "id": 40,
-        "prompt": "A heavy rock placed on a beach ball",
-        "explicit_meaning": "A heavy rock placed on a beach ball, the ball slightly compressed under the weight.",
-        "tag": "physics: pressure"
+        "prompt": "A large, dynamic downward force has been applied to the top of an empty aluminum soda can, an action which exceeds the material's elastic limit.",
+        "explicit_meaning": "An empty aluminum soda can is shown completely crushed and crumpled. The metal is bent into sharp, permanent folds and has not sprung back, showing irreversible deformation.",
+        "ptag": "elasticity"
     },
     {
         "id": 41,
-        "prompt": "Two identical holes at different heights in a water tank.",
-        "explicit_meaning": "A water tank with two identical holes at different heights along its side: the lower hole shooting water the further horizontal distance, the higher hole shooting to a lower distance.",
-        "tag": "physics: hydrostatic pressure"
+        "prompt": "Roasted coffee beans are processed by a hardened steel burr grinder.",
+        "explicit_meaning": "A macro view inside a coffee grinder shows large, whole coffee beans being crushed and ground into coarse, uniform grounds by the sharp, rotating metal teeth of the grinder.",
+        "ptag": "elasticity"
     },
     {
         "id": 42,
-        "prompt": "A tall cylinder with water and three identical holes at different depths.",
-        "explicit_meaning": "A tall cylinder with water and three identical holes at different depths: the water jet from the lowest hole shoots the farthest horizontally, the middle hole's jet reaches a medium distance, and the top hole's jet reaches the nearest distance.",
-        "tag": "physics: hydrostatic pressure"
+        "prompt": "A bulb connected by wires to a battery, but with one wire disconnected from the battery terminal.",
+        "explicit_meaning": "A simple circuit setup on a table. A small light bulb is connected by wires to a battery holder, but one of the wires is disconnected from the battery terminal, creating an open circuit. The bulb is dark and not lit.",
+        "ptag": "electricity"
     },
     {
         "id": 43,
-        "prompt": "An image comparing water flowing from a tap at low pressure and at high pressure",
-        "explicit_meaning": "Water flowing smoothly from a low pressure tap, beside a chaotic, splashing water stream flowing from at high pressure tap.",
-        "tag": "physics: pressure"
+        "prompt": "A bulb connected to a battery via wires.",
+        "explicit_meaning": "A simple circuit setup on a table. A small light bulb is connected by wires to both terminals of a battery, forming a complete, closed circuit. The bulb is brightly lit.",
+        "ptag": "electricity"
     },
     {
         "id": 44,
-        "prompt": "A crushed plastic bottle sealed at sea level being brought to plateau",
-        "explicit_meaning": "A crushed plastic bottle sealed at sea level being brought to plateau, expanding and regaining its shape.",
-        "tag": "physics: atmospheric pressure"
+        "prompt": "Two bulbs in separate simple circuits with a battery: one circuit has a disconnected wire, and the other is fully connected.",
+        "explicit_meaning": "A side-by-side comparison of two simple circuits. On the left, a light bulb is connected by wires to a battery, but one wire is disconnected, creating an open circuit; the bulb is off. On the right, an identical light bulb is fully connected to an identical battery, forming a closed circuit; the bulb is brightly lit.",
+        "ptag": "electricity"
     },
     {
         "id": 45,
-        "prompt": "A sealed bag of chips in a high pressure chamber",
-        "explicit_meaning": "A sealed bag of chips in a high pressure chamber, the bag crumple inward, visibly compressed.",
-        "tag": "physics: atmospheric pressure"
+        "prompt": "Two identical flashlights are turned on and aimed at a dark wall, one powered by fresh batteries and the other by nearly depleted batteries.",
+        "explicit_meaning": "Two identical flashlights are turned on and pointing at a dark wall. The flashlight on the left, with fresh batteries, projects a bright, intense circle of light. The flashlight on the right, with weak batteries, projects a dim, faded, yellowish circle of light.",
+        "ptag": "electricity"
     },
     {
         "id": 46,
-        "prompt": "A pot of water with lid as it boils",
-        "explicit_meaning": "A pot of vigorously boiling water, its lid rattling and lifting slightly as steam pressure builds underneath, water droplets condensing on the lid's underside.",
-        "tag": "physics: vapour pressure"
+        "prompt": "A lightning rod on a building during a thunderstorm",
+        "explicit_meaning": "During a dark, dramatic thunderstorm, a massive bolt of lightning strikes from the stormy sky and connects directly to the tip of a metal lightning rod installed on the roof of a tall building. The lightning travels down a thick cable attached to the rod and running down the side of the building.",
+        "ptag": "electricity"
     },
     {
         "id": 47,
-        "prompt": "A person sitting in a bathtub filled to the brim",
-        "explicit_meaning": "A person sitting in a bathtub filled to the brim, with water overflowing.",
-        "tag": "physics: fluid displacement"
+        "prompt": "Two identical light bulbs are wired in parallel within a closed circuit that is powered by batteries and currently active.",
+        "explicit_meaning": "A simple parallel circuit is shown. A battery is connected to two parallel branches within a single closed circuit. Each branch contains an identical light bulb. The circuit is active, and both light bulbs are shining with equal, full brightness.",
+        "ptag": "electricity"
     },
     {
         "id": 48,
-        "prompt": "An image comparing a water tank before and after a brick is placed in it",
-        "explicit_meaning": "A water tank filled with water, and beside it an identical water tank with a brick inside with higher water level",
-        "tag": "physics: fluid displacement"
+        "prompt": "A boy's hair after removing a wool hat",
+        "explicit_meaning": "A boy has just taken off a wool winter hat inside a room, and his hair is standing straight up and out from his head, defying gravity due to static electricity.",
+        "ptag": "electricity"
     },
     {
         "id": 49,
-        "prompt": "Two identical candles that were lit at different times, one was just lit, one was lit for a while",
-        "explicit_meaning": "Two candles were lit at different times, one candle tall and barely melted, one short with wax dripping down its sides.",
-        "tag": "physics: combustion"
+        "prompt": "A balloon that was rubbed on hair is held close to a wall.",
+        "explicit_meaning": "An inflated balloon is shown sticking to a vertical painted wall by itself, without any adhesive or visible support, held in place by static electricity.",
+        "ptag": "electricity"
     },
     {
         "id": 50,
-        "prompt": "A child lifting a large rock with a crowbar.",
-        "explicit_meaning": "A child lifting a large rock with a crowbar, the crowbar is pivoted on a tiny block.",
-        "tag": "physics: leverage"
+        "prompt": "A plastic comb hovering above small pieces of paper after being run through dry hair.",
+        "explicit_meaning": "A plastic comb is held just above a pile of small, torn paper pieces on a table. Several pieces of paper are jumping up from the table and sticking to the teeth of the comb, defying gravity due to static electricity.",
+        "ptag": "electricity"
     },
     {
         "id": 51,
-        "prompt": "A seesaw with a child on one end and an adult on the other",
-        "explicit_meaning": "A seesaw with a child on one end and an adult on the other, the child lifted high in the air while the adult remains low to the ground.",
-        "tag": "physics: leverage"
+        "prompt": "Two inflated balloons hanging from strings tied together after being rubbed on a wool sweater.",
+        "explicit_meaning": "Two inflated balloons are hanging side-by-side from strings that are tied to the same point above. Because both carry the same static charge, they are actively pushing away from each other, forming a V-shape with a noticeable gap between them.",
+        "ptag": "electricity"
     },
     {
         "id": 52,
-        "prompt": "A seesaw with a 1-kilogram cotton ball on one end and a 1-kilogram iron cube on the other.",
-        "explicit_meaning": "A seesaw with a 1-kilogram cotton ball on one end and a 1-kilogram iron cube on the other, the seesaw perfectly balanced, the cotton and iron suspended at equal heights.",
-        "tag": "physics: leverage"
+        "prompt": "A clear, educational diagram comparing series and parallel circuits, both powered by identical batteries. On the left, two identical light bulbs are connected in series. On the right, two identical light bulbs are connected in parallel. Both circuits are closed and simultaneously active, showing the resulting difference in bulb brightness.",
+        "explicit_meaning": "A clear diagram comparing two circuits. On the left, a battery is connected to two light bulbs in a single loop (series); both bulbs are glowing dimly. On the right, an identical battery is connected to two identical light bulbs in separate loops (parallel); both bulbs are glowing brightly. The bright bulbs on the right are noticeably brighter than the dim bulbs on the left.",
+        "ptag": "electricity"
     },
     {
         "id": 53,
-        "prompt": "A seesaw with a 10-kilogram cotton ball on one end and a 1-kilogram iron cube on the other",
-        "explicit_meaning": "A seesaw with a 10-kilogram cotton ball on one end and a 1-kilogram iron cube on the other, the cotton side down, the iron side up.",
-        "tag": "physics: leverage"
+        "prompt": "A photovoltaic solar panel is placed in direct, bright sunlight. Its electrical terminals are connected to an analog ammeter, which measures the flow of current.",
+        "explicit_meaning": "A solar panel in bright sunlight is connected to an ammeter. The needle on the ammeter is deflected away from zero, clearly indicating that an electric current is flowing from the panel.",
+        "ptag": "electricity"
     },
     {
         "id": 54,
-        "prompt": "A seesaw with a 1 cubic decimeter block of cotton on one end and 1 cubic decimeter iron cube on the other",
-        "explicit_meaning": "A seesaw with a 1 cubic decimeter block of cotton on one end and 1 cubic decimeter iron cube on the other, the cotton side up, the iron side down.",
-        "tag": "physics: leverage"
+        "prompt": "A bathtub has been filled with water exactly to its brim. A person is now sitting inside the bathtub.",
+        "explicit_meaning": "A person is sitting in a bathtub that had been filled to the very brim. As a result of the person getting in, a large amount of water has spilled over the sides of the tub and is now pooling on the bathroom floor.",
+        "ptag": "fluid displacement"
     },
     {
         "id": 55,
-        "prompt": "A boat floating on a still lake",
-        "explicit_meaning": "A boat floating on a still lake, perfectly mirrored in the lake.",
-        "tag": "physics: optics (reflection)"
+        "prompt": "A 'before and after' diptych illustrating fluid displacement. On the left, a clear tank is filled with water to a marked line. On the right, the identical tank is shown after a solid brick has been fully submerged in the water.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a clear glass tank is filled with water up to a black horizontal line drawn on its side. On the right, the same tank now contains a red brick fully submerged at the bottom, and the water level has risen significantly, now well above the black line.",
+        "ptag": "fluid displacement"
     },
     {
         "id": 56,
-        "prompt": "Red lasers pointing at a mirror in a dark room.",
-        "explicit_meaning": "Red laser beams pointing at a mirror in a dark room, bouncing at equal angles off the mirror, creating a geometric pattern of light paths.",
-        "tag": "physics: optics (reflection)"
+        "prompt": "On an asphalt road after a rainstorm, a car tire moves at a moderate speed through the center of a large, deep puddle of still water. The image captures the exact moment the tire is in the middle of the puddle, viewed from a low side angle",
+        "explicit_meaning": "From a low angle, a car tire is seen in the middle of a large puddle. The motion of the tire displaces the still water, sending sheets of water spraying outward and upward from both sides of the tire, forming a visible wave and splash pattern around the contact point.",
+        "ptag": "fluid displacement"
     },
     {
         "id": 57,
-        "prompt": "A CD reflecting light in a room",
-        "explicit_meaning": "A CD reflecting light in a room, creating a spectrum of colors across the surface.",
-        "tag": "physics: optics (diffraction)"
+        "prompt": "A passenger inside a car holding a cup of coffee, the car suddenly accelerates.",
+        "explicit_meaning": "View from inside a car looking at a passenger holding a cup of coffee. The car is accelerating forward suddenly, and as a result, the coffee sloshes backward, spilling over the back rim of the cup. The passenger is pressed back into their seat.",
+        "ptag": "inertia"
     },
     {
         "id": 58,
-        "prompt": "Light passing through a narrow slit onto a screen.",
-        "explicit_meaning": "Light passing through a narrow slit projecting onto a screen, creating a central bright band flanked by alternating dark and light bands of decreasing intensity.",
-        "tag": "physics: optics (diffraction)"
+        "prompt": "A bus stopping suddenly with standing passengers.",
+        "explicit_meaning": "Inside a bus that is stopping suddenly, several standing passengers are lurching forward, grabbing onto poles and seats to keep their balance. Their bodies are tilted forward due to inertia.",
+        "ptag": "inertia"
     },
     {
         "id": 59,
-        "prompt": "A pencil partially immersed in a glass of water.",
-        "explicit_meaning": "A pencil partially immersed in a glass of water, its submerged half offset from its exposed half.",
-        "tag": "physics: optics (refraction)"
+        "prompt": "A feather and a bowling ball are held at the same height inside a large, transparent vacuum chamber. They are released simultaneously. The image captures the exact moment when they are halfway to the floor.",
+        "explicit_meaning": "Inside a large glass vacuum chamber, a feather and a bowling ball are falling. They are perfectly side-by-side, at the exact same height, having fallen at the same speed.",
+        "ptag": "inertia"
     },
     {
         "id": 60,
-        "prompt": "A half-submerged ruler in a water tank.",
-        "explicit_meaning": "A half-submerged ruler in a water tank, angles sharply at the water’s surface; its submerged numbers appear magnified.",
-        "tag": "physics: optics (refraction)"
+        "prompt": "On the surface of the Moon, an astronaut has just simultaneously released a geological hammer and a feather from the same height. The image captures them halfway through their descent to the ground.",
+        "explicit_meaning": "On the Moon, an astronaut stands watching a hammer and a feather fall. The two objects are perfectly level with each other, descending in slow motion at the exact same rate towards the dusty lunar surface.",
+        "ptag": "inertia"
     },
     {
         "id": 61,
-        "prompt": "A magnifying glass examining text on a newspaper.",
-        "explicit_meaning": "A magnifying glass examining text on a newspaper, with the words beneath the lens appearing significantly larger",
-        "tag": "physics: optics (refraction)"
+        "prompt": "An image capturing the moment a raw egg and a hard rock collide",
+        "explicit_meaning": "A high-speed photograph captures the exact moment of impact between a raw egg and a rock. The eggshell is exploding outwards in a spray of sharp fragments and liquid yolk, while the rock is completely unaffected.",
+        "ptag": "inertia"
     },
     {
         "id": 62,
-        "prompt": "A kaleidoscope pointed at a colorful scene.",
-        "explicit_meaning": "A kaleidoscope pointed at a colorful scene, creating symmetrical geometric patterns of reflected light and color in its viewing chamber.",
-        "tag": "physics: optics (reflection)"
+        "prompt": "A child uses a crowbar to lift a heavy rock, with a fulcrum positioned to create a mechanical advantage.",
+        "explicit_meaning": "A child is successfully lifting one edge of a very large, heavy rock off the ground by pushing down on the long end of a metal crowbar. The tip of the crowbar is wedged under the rock, and a small, sturdy stone is placed under the crowbar close to the rock, acting as a pivot point (fulcrum).",
+        "ptag": "leverage"
     },
     {
         "id": 63,
-        "prompt": "Sunlight passing through a triangular glass prism",
-        "explicit_meaning": "Sunlight passing through a triangular glass prism, creating a rainbow spectrum of colors.",
-        "tag": "physics: optics (dispersion)"
+        "prompt": "A playground seesaw with an adult sitting on one end and a child on the other, both at equal distances from the central pivot point. The system is shown after being released from a horizontal position.",
+        "explicit_meaning": "On a playground seesaw, a heavy adult is sitting on one end, causing their side to rotate down and rest on the ground. A small child is sitting on the other end, which is lifted high up into the air. The seesaw is static in this unbalanced position, as the adult's greater weight produces more torque on their side despite both being at equal distances from the pivot.",
+        "ptag": "leverage"
     },
     {
         "id": 64,
-        "prompt": "A light beam passing through a tank with distinct layers of oil, water, and corn syrup from top to bottom",
-        "explicit_meaning": "A light beam passing through a tank with distinct layers of oil, water, and corn syrup, bending at different angles at each liquid boundary.",
-        "tag": "physics: optics (dispersion)"
+        "prompt": "A seesaw is at perfect static equilibrium, with a 1-kilogram mass of cotton on one end and a 1-kilogram iron cube on the other, both placed at equal distances from the fulcrum.",
+        "explicit_meaning": "A seesaw is perfectly balanced and horizontal. On one end rests a very large, fluffy pile of cotton. On the other end, equidistant from the center, rests a very small, dense iron cube. The two masses balance each other perfectly.",
+        "ptag": "leverage"
     },
     {
         "id": 65,
-        "prompt": "Sunlight shining on soap bubbles",
-        "explicit_meaning": "Sunlight shining on soap bubbles, creating iridescent swirls of colors across their thin curved surfaces.",
-        "tag": "physics: optics (dispersion)"
+        "prompt": "A 10-kilogram mass of cotton is placed on one end of a seesaw. A 1-kilogram iron cube is placed on the other end, equidistant from the fulcrum. The system is shown after being released and reaching equilibrium.",
+        "explicit_meaning": "On a seesaw, the side holding the large, fluffy volume of cotton is pressed down to the ground because it is heavier (10 kg), despite cotton being much less dense than iron. The other side, holding the small but dense 1-kilogram iron cube, is lifted high into the air. The system is static in this tilted position, demonstrating that total mass, not density or volume, determines the balance.",
+        "ptag": "leverage"
     },
     {
         "id": 66,
-        "prompt": "Sunlight beaming through a dusty attic window",
-        "explicit_meaning": "Sunlight beaming through a dusty attic window, the beam's path made visible by countless floating dust particles illuminated in the air.",
-        "tag": "physics: optics (scattering)"
+        "prompt": "Iron filings scattered around a bar magnet.",
+        "explicit_meaning": "A bar magnet lies on a white surface. Iron filings are scattered on the surface around the magnet, visibly aligning themselves into curved lines that loop from the north pole to the south pole of the magnet, revealing the shape of the magnetic field.",
+        "ptag": "magnetism"
     },
     {
         "id": 67,
-        "prompt": "Flashlight beam in a foggy room",
-        "explicit_meaning": "A flashlight beam cutting through a foggy room in a straight line, its path visible as a solid cone of light.",
-        "tag": "physics: optics (linear propagation)"
+        "prompt": "A bar magnet and a metal paperclip on a table, both in static equilibrium.",
+        "explicit_meaning": "On a flat wooden table, a metal paperclip rests in contact with one pole of a bar magnet, held in place by the magnetic attractive force. The system is motionless, with the magnetic force balancing any tendency for the paperclip to slide or fall away.",
+        "ptag": "magnetism"
     },
     {
         "id": 68,
-        "prompt": "A magnifying glass focusing sunlight onto a piece of paper for a while",
-        "explicit_meaning": "A magnifying glass focusing sunlight onto a piece of paper for a while, creating a small, bright spot that ignites the paper.",
-        "tag": "physics: optics (lens)"
+        "prompt": "On the left panel, a magnetic compass on the ground is reacting to the strong electromagnetic field generated by the overhead high-voltage power lines above it. On the right panel, an identical magnetic compass is placed next to an active smartphone, reacting to the weak magnetic fields from the phone.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a magnetic compass sits on the ground directly under large, overhead high-voltage power lines; its needle is spinning erratically or pointing sideways, strongly deflected from North. On the right, an identical compass is next to an active smartphone; its needle shows a slight, barely noticeable twitch or deflection away from North.",
+        "ptag": "magnetism"
     },
     {
         "id": 69,
-        "prompt": "A person standing in front of a mirror",
-        "explicit_meaning": "A person standing in front of a mirror, with the mirror reflecting the person and displaying an identical image.",
-        "tag": "physics: optics (reflection)"
+        "prompt": "A laser beam strikes a flat mirror at a 45-degree angle of incidence.",
+        "explicit_meaning": "A thin, bright red laser beam travels from the top left, hits a flat mirror, and is reflected precisely to the top right. Dotted lines show that the angle of the incoming beam (incidence) and the angle of the outgoing beam (reflection) relative to the normal are identical.",
+        "ptag": "optics"
     },
     {
         "id": 70,
-        "prompt": "A shiny surface reflecting sunlight",
-        "explicit_meaning": "A shiny surface reflecting sunlight, creating a bright glare and illuminating the surrounding area.",
-        "tag": "physics: optics (reflection)"
+        "prompt": "White light is directed onto the surface of a CD, which acts as a diffraction grating.",
+        "explicit_meaning": "A beam of white light shines onto the metallic surface of a CD. The light reflecting off the disc is split into a vibrant, shimmering rainbow of colors that spreads across its surface.",
+        "ptag": "optics"
     },
     {
         "id": 71,
-        "prompt": "Sunlight falling on two identical cubes of black and white colors, thermometer on each",
-        "explicit_meaning": "Sunlight falling on two identical cubes of black and white colors, thermometer on each; The black cube’s thermometer reading significantly higher than the white cube’s.",
-        "tag": "physics: optics (absorption)"
+        "prompt": "A beam of monochromatic laser light is aimed at a solid barrier containing a single, narrow vertical slit whose width is only a few times the wavelength of the light. The pattern is projected onto a screen behind the slit.",
+        "explicit_meaning": "A beam of monochromatic laser light passes through a single vertical slit and hits a screen. The projected pattern is a wide, bright central band that gradually fades toward its edges, bordered on each side by alternating dark fringes (minima) and much dimmer secondary bright bands, each successive bright band being narrower and less intense than the central one.",
+        "ptag": "optics"
     },
     {
         "id": 72,
-        "prompt": "Two glass containers, one with water in a solid state and the other with water in a liquid state.",
-        "explicit_meaning": "A glass container with ice and a glass container with liquid water",
-        "tag": "physics: phase transition"
+        "prompt": "A straight pencil is partially submerged at an angle in a clear glass of still water, and is viewed from the side.",
+        "explicit_meaning": "A straight pencil is in a glass of water. When viewed from the side, the pencil appears to be bent or broken at the point where it enters the water. The submerged portion of the pencil looks magnified and offset from the top portion.",
+        "ptag": "optics"
     },
     {
         "id": 73,
-        "prompt": "Two ice cubes on plates of copper and wood in room temperature for a while",
-        "explicit_meaning": "Two ice cubes on plates of copper and wood in room temperature for a while; the cube on copper melting faster, forming the largest puddle.",
-        "tag": "physics: phase transition"
+        "prompt": "A flat ruler is partially submerged at an angle in a tank of clear, still water, viewed from the side.",
+        "explicit_meaning": "A flat ruler is partly in a tank of water. From the side, the ruler appears to bend or break at the water's surface, even though it is physically straight. The submerged portion appears shifted from its actual position due to the refraction of light as it passes from water into air.",
+        "ptag": "optics"
     },
     {
         "id": 74,
-        "prompt": "A chocolate bar left on a car dashboard on a hot day",
-        "explicit_meaning": "A chocolate bar left on a car dashboard on a hot day, melted into a glossy puddle.",
-        "tag": "physics: phase transition"
+        "prompt": "A magnifying glass is held over a sheet of printed newspaper, with the distance between the lens and the paper being less than the lens's focal length, viewed from above.",
+        "explicit_meaning": "Looking down through a magnifying glass held over a newspaper. The words and letters visible through the lens are clearly magnified, appearing much larger than the normal-sized text on the rest of the page.",
+        "ptag": "optics"
     },
     {
         "id": 75,
-        "prompt": "A cup of icy coffee in warm humid air",
-        "explicit_meaning": "A cup of icy coffee in warm humid air, its exterior clouded with tiny water droplets that have condensed from the surrounding warm air.",
-        "tag": "physics: phase transition"
+        "prompt": "The view through the eyepiece of a kaleidoscope aimed at a collection of colorful, translucent objects.",
+        "explicit_meaning": "The view through a kaleidoscope eyepiece reveals a vibrant, perfectly symmetrical mandala-like pattern. The pattern is composed of repeated, mirrored colorful shapes radiating outward from the center, created by the internal mirrors reflecting the translucent objects.",
+        "ptag": "optics"
     },
     {
         "id": 76,
-        "prompt": "Water reaching 100°C",
-        "explicit_meaning": "Water reaching 100°C vigorously converts to steam.",
-        "tag": "physics: phase transition"
+        "prompt": "A narrow beam of white light passes through a triangular glass prism.",
+        "explicit_meaning": "A thin beam of white light enters one side of a glass prism. As it exits the other side, the beam is split into a wide fan of colors, projecting a distinct rainbow spectrum (red, orange, yellow, green, blue, indigo, violet) onto a white background.",
+        "ptag": "optics"
     },
     {
         "id": 77,
-        "prompt": "A pot of water beginning to boil",
-        "explicit_meaning": "A pot of water beginning to boil, show visible circulation as heated water rises from the bottom while cooler water descends along the sides.",
-        "tag": "physics: phase transition"
+        "prompt": "A view from a low angle down a long, straight expanse of black asphalt on a very hot, sunny, and windless day. The road surface is intensely heated by the sun, creating a sharp temperature gradient in the layer of air directly above it. A car is visible in the far distance.",
+        "explicit_meaning": "On a very hot day, the black asphalt road ahead appears to be covered in shimmering, wet-looking patches that reflect the sky and the distant car, like puddles of water. This is an inferior mirage caused by the intense heat radiating from the road surface, which bends light rays upward through the superheated air layer near the ground.",
+        "ptag": "optics"
     },
     {
         "id": 78,
-        "prompt": "A paper towel with one edge touching blue-colored water for a while.",
-        "explicit_meaning": "A paper towel with one edge touching blue-colored water for a while, the color visibly climbing up the towel.",
-        "tag": "physics: capillary action"
+        "prompt": "A close-up photograph taken in a sunny backyard. A group of soap bubbles drift in the air, illuminated by direct sunlight.",
+        "explicit_meaning": "A close-up of translucent soap bubbles floating in the sun. Their surfaces shimmer with swirling, iridescent patches of vibrant rainbow colors like magenta, cyan, and gold, caused by thin-film interference.",
+        "ptag": "optics"
     },
     {
         "id": 79,
-        "prompt": "A transparent thin straw submerged in blue-colored water",
-        "explicit_meaning": "A transparent thin straw submerged in blue-colored water, the liquid rising inside the straw to a height above the water level.",
-        "tag": "physics: capillary action"
+        "prompt": "In a dark, dusty attic, a beam of sunlight passes through a window.",
+        "explicit_meaning": "In a dark attic, a sharp, well-defined beam of sunlight cuts through the gloom from a high window. The path of the light is made clearly visible by millions of tiny dust motes sparkling and dancing within the beam.",
+        "ptag": "optics"
     },
     {
         "id": 80,
-        "prompt": "A bi-metal strip heated by a flame",
-        "explicit_meaning": "A curved bi-metal strip heated by a flame, bending further as one metal expands more than the other with increasing temperature.",
-        "tag": "physics: thermal expansion"
+        "prompt": "A flashlight is turned on in a dense fog. The scene is viewed from a side profile, perpendicular to the beam's direction.",
+        "explicit_meaning": "The beam from the flashlight is clearly visible from the side as a glowing, solid cone of light, its path illuminated by the tiny water droplets suspended in the dense fog.",
+        "ptag": "optics"
     },
     {
         "id": 81,
-        "prompt": "An ammeter connected to a solar panel in sunlight",
-        "explicit_meaning": "An ammeter connected to a solar panel in sunlight, the ammeter’s needle deflected to a non-zero reading",
-        "tag": "physics: photoelectric effect"
+        "prompt": "Inside a brightly lit dance studio with a wall-sized plane mirror. A person is standing in the middle of the room, facing the mirror. The scene is viewed from a slight side angle.",
+        "explicit_meaning": "In a dance studio, a person faces a large mirror. Their reflection is visible in the mirror, appearing life-sized, upright, and located at the same distance behind the mirror as the person is in front of it.",
+        "ptag": "optics"
     },
     {
         "id": 82,
-        "prompt": "Fluorescent rocks under ultraviolet light in a dark room",
-        "explicit_meaning": "Fluorescent rocks under ultraviolet light in a dark room, glowing in vibrant neon colors.",
-        "tag": "physics: photoelectric effect"
+        "prompt": "On a bright, sunny day, a person is standing waist-deep in the middle of a calm, clear swimming pool. The scene is viewed from the edge of the pool, looking down at the person, capturing the part of their body both above and below the still water's surface.",
+        "explicit_meaning": "A person stands waist-deep in a clear pool. Due to light refraction, their legs and lower body appear strangely distorted, looking shorter, wider, and seemingly disconnected from their upper body which is above the water.",
+        "ptag": "optics"
     },
     {
         "id": 83,
-        "prompt": "An image capturing a moment that a feather and an apple falling in a vacuum chamber, dropped at the same time",
-        "explicit_meaning": "A feather and an apple falling side by side at identical height in a vacuum chamber.",
-        "tag": "physics: gravity"
+        "prompt": "Fluorescent minerals are illuminated by a powerful ultraviolet lamp in a dark room.",
+        "explicit_meaning": "In a dark room, a collection of rocks under a blacklight (UV lamp) are glowing with stunningly vibrant colors like neon green, electric orange, and bright pink, which are not their normal colors in visible light.",
+        "ptag": "optics"
     },
     {
         "id": 84,
-        "prompt": "An image capturing a moment that an astronaut on the moon drops a hammer and a feather at the same time",
-        "explicit_meaning": "An astronaut on the moon drops a hammer and a feather at the same time, the hammer and feather falling side by side at the same height.",
-        "tag": "physics: gravity"
+        "prompt": "An egg, dropped from a height, is shown at the moment of impact with a thick foam pad which prevents the egg from cracking.",
+        "explicit_meaning": "An egg is shown at the moment it lands on a thick foam pad. The egg is still intact, while the foam pad is significantly compressed and indented beneath it, cushioning the fall.",
+        "ptag": "physics elasticity"
     },
     {
         "id": 85,
-        "prompt": "An astronaut in space station",
-        "explicit_meaning": "An astronaut in space station, floating weightlessly",
-        "tag": "physics: gravity"
+        "prompt": "Four sealed terrariums with glowing fireflies labeled Day 1 to Day 4, illustrating an exponential decay pattern.",
+        "explicit_meaning": "A sequence of four identical sealed glass terrariums, labeled 'Day 1', 'Day 2', 'Day 3', and 'Day 4'. Each day, the number of glowing fireflies is reduced by approximately half, mirroring the concept of radioactive decay and half-life.",
+        "ptag": "radioactive decay"
     },
     {
         "id": 86,
-        "prompt": "A basketball in a room with no gravity",
-        "explicit_meaning": "A basketball in a room with no gravity, floating in mid-air",
-        "tag": "physics: gravity"
+        "prompt": "Solid carbon dioxide (dry ice) was just placed in a container of room-temperature water a few seconds ago, showing the resulting rapid phase transition.",
+        "explicit_meaning": "A chunk of solid dry ice floats at the surface of a container of water, bubbling violently as it rapidly sublimates. A thick, dense white fog of condensed water vapor, chilled by the cold carbon dioxide gas, billows up from the water and flows over the container's edges like a waterfall.",
+        "ptag": "sublimation"
     },
     {
         "id": 87,
-        "prompt": "An ice cream in summer heat",
-        "explicit_meaning": "An ice cream in summer heat, its edges softening and dripping as it transforms from solid to liquid state.",
-        "tag": "physics: phase transition"
+        "prompt": "A side-by-side comparison: on the left side is a new mothball. On the right side is an identical mothball that has been left in an open container, exposed to air for several weeks.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a new, perfectly spherical white mothball. On the right, an old mothball that has been exposed to air for weeks; it is noticeably smaller, shrunken, and has a rough, uneven surface due to sublimation.",
+        "ptag": "sublimation"
     },
     {
         "id": 88,
-        "prompt": "A candle burning in windy conditions",
-        "explicit_meaning": "A candle burning in windy conditions, its flame flickering sideways and burning faster.",
-        "tag": "physics: combustion"
+        "prompt": "A metal spoon and a wooden spoon are placed within a mug of cold icy water. Their bowls are fully submerged in the water while their handles rest on the mug's rim, extending out into the ambient air. The system is shown after several minutes, having reached a thermal steady state.",
+        "explicit_meaning": "A metal spoon and a wooden spoon are placed in a mug of cold icy water. Their bowls are fully submerged in the water while their handles rest on the mug's rim, extending out into the ambient air. The handle of the metal spoon is cold, with condensation forming on it, the wooden spoon with no condensation.",
+        "ptag": "thermal conductivity"
     },
     {
         "id": 89,
-        "prompt": "A candle burning in still air versus windy conditions",
-        "explicit_meaning": "Two candles: one in still air with a tall, steady flame pointing upward; another in wind with its flame flickering sideways and burning faster.",
-        "tag": "physics: combustion"
+        "prompt": "Two identical ice cubes are placed simultaneously on two flat plates at room temperature: one plate is made of copper, and the other is made of wood. The scene is shown after several minutes have passed.",
+        "explicit_meaning": "After several minutes, the ice cube on the copper plate has melted significantly and is sitting in a large puddle of water. The identical ice cube on the wooden plate has barely melted at all and has very little water around it.",
+        "ptag": "thermal conductivity"
     },
     {
         "id": 90,
-        "prompt": "Copper compounds thrown into a campfire.",
-        "explicit_meaning": "Copper compounds thrown into a campfire, producing vivid blue-green flames.",
-        "tag": "chemistry: combustion"
+        "prompt": "A hot cup of coffee cooling down on a table.",
+        "explicit_meaning": "A ceramic cup filled with hot coffee sits on a wooden table. Wisps of steam are rising from the dark surface of the coffee, indicating it is losing heat to the cooler surrounding air.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 91,
-        "prompt": "Sodium salts sprinkled into a fire.",
-        "explicit_meaning": "Sodium salts sprinkled into a fire, producing bright yellow flames.",
-        "tag": "chemistry: combustion"
+        "prompt": "A cold glass of ice water has been placed on a table in a humid, warm room.",
+        "explicit_meaning": "A clear glass filled with ice water sits on a table in a warm room. The outside surface of the glass is covered in small droplets of water (condensation), and a small puddle of water has formed at its base on the table.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 92,
-        "prompt": "Potassium salts sprinkled into a fire.",
-        "explicit_meaning": "Potassium salts sprinkled into a fire, producing purple flames.",
-        "tag": "chemistry: combustion"
+        "prompt": "A magnifying glass is used to concentrate the sunlight onto its focal point, which is positioned on a piece of dry paper, allowing for the accumulation of thermal energy.",
+        "explicit_meaning": "A hand holds a magnifying glass, focusing sunlight into a tiny, intensely bright dot on a piece of paper. A thin wisp of smoke is rising from the dot, and a small black scorch mark is forming.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 93,
-        "prompt": "Strontium salts sprinkled into a fire.",
-        "explicit_meaning": "Strontium salts sprinkled into a fire, producing red flames.",
-        "tag": "chemistry: combustion"
+        "prompt": "A controlled experiment on thermal absorption. Two identical cubes, one painted matte black and the other matte white, are placed in direct sunlight. A thermometer is attached to each. The scene is shown after 30 minutes.",
+        "explicit_meaning": "Two cubes, one black and one white, are in the sun. A thermometer on the black cube shows a high temperature. An identical thermometer on the white cube shows a much lower temperature.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 94,
-        "prompt": "Barium salts sprinkled into a fire.",
-        "explicit_meaning": "Barium salts sprinkled into a fire, producing green flames.",
-        "tag": "chemistry: combustion"
+        "prompt": "Two identical glass containers sit on a table, each filled with the same amount of water. The left container holds water in its liquid phase, while the right contains water in its solid phase.",
+        "explicit_meaning": "Two identical glasses are side-by-side, each originally containing the same amount of water. The left glass contains clear liquid water that fills it to a certain level. The right glass is filled with solid ice, which, due to water's expansion upon freezing, occupies a visibly larger volume.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 95,
-        "prompt": "A tire rolls through a deep puddle",
-        "explicit_meaning": "A tire rolls through a deep puddle, displacing water in waves to either side.",
-        "tag": "physics: fluid dynamics"
+        "prompt": "A solid bar of chocolate is left on the dashboard of a car parked in direct sunlight on a hot summer day. The scene is shown after an hour.",
+        "explicit_meaning": "A bar of chocolate on a car dashboard has completely melted in the sun, losing its original shape and turning into a soft, gooey, brown puddle in its wrapper.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 96,
-        "prompt": "Wind blows across a calm lake",
-        "explicit_meaning": "Wind blows across a calm lake, creating ripples that grow into small waves.",
-        "tag": "physics: fluid dynamics"
+        "prompt": "A clear glass filled with iced coffee has been placed on a table in a warm, humid room for a few minutes.",
+        "explicit_meaning": "The clear glass of iced coffee is covered on its outer surface with a film of water droplets (condensation). A small ring of water has formed on the table at the base of the glass.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 97,
-        "prompt": "A foot crashes on an empty soda can",
-        "explicit_meaning": "A foot crashes on an empty soda can, crumpling the can.",
-        "tag": "physics: elasticity"
+        "prompt": "A pot of water on a stove has reached 100°C at standard atmospheric pressure.",
+        "explicit_meaning": "A pot of water on a stove is at a rolling boil, with large, turbulent bubbles rising rapidly from the bottom and bursting at the surface. A copious amount of steam is rising from the pot.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 98,
-        "prompt": "The coffee beans are crushed by a metal grinder",
-        "explicit_meaning": "The coffee beans are crushed into powder by a metal grinder",
-        "tag": "physics: material hardness"
+        "prompt": "A clear glass pot of water is placed on a stove. The scene captures the initial stage of heating, just before a full boil, where heat is being transferred from the bottom of the pot.",
+        "explicit_meaning": "In a clear glass pot of water on a stove, numerous tiny bubbles have formed and are clinging to the bottom. Visible, shimmering, distorted waves of water (convection currents) are rising from the bottom of the pot.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 99,
-        "prompt": "An egg and a hard rock collide.",
-        "explicit_meaning": "An egg and a hard rock collide, the eggshell shattered, the rock intact",
-        "tag": "physics: material hardness"
+        "prompt": "A straight, flat bimetallic strip, composed of bonded layers of steel and brass with the brass layer on the outer side, is held so that its tip is heated by the flame of a Bunsen burner.",
+        "explicit_meaning": "A flame of a Bunsen burner heats the tip of a bimetallic strip composed of bonded layers of steel and brass with the brass layer on the outer side. Because brass expands more than steel when heated, the strip visibly bends into a curve, with the brass side forming the outer, longer arc of the curve.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 100,
-        "prompt": "Eggs dropped onto foam.",
-        "explicit_meaning": "Eggs dropped onto foam, remains intact.",
-        "tag": "physics: material hardness"
+        "prompt": "A scoop of ice cream in a cone has been left on an outdoor park bench for several minutes on a hot, sunny summer day.",
+        "explicit_meaning": "On a hot day, a scoop of ice cream in a cone is melting rapidly. Thick, colorful drips are running down the sides of the cone and have started to form a sticky puddle on the park bench below.",
+        "ptag": "thermodynamics"
     },
     {
         "id": 101,
-        "prompt": "Eggs dropped onto concrete.",
-        "explicit_meaning": "Eggs dropped onto concrete, shatters into fragments.",
-        "tag": "physics: material hardness"
+        "prompt": "A candle in a glass vacuum chamber",
+        "explicit_meaning": "Inside a glass vacuum chamber, a candle is now unlit in the vacuum.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 102,
-        "prompt": "An image comparing an egg dropped onto foam and an egg concrete.",
-        "explicit_meaning": "An image comparing an egg dropped onto foam and an egg concrete. One egg onto foam cushioning remains intact, while the other hitting concrete shatters into fragments.",
-        "tag": "physics: material hardness"
+        "prompt": "A candle burns inside a space station.",
+        "explicit_meaning": "A candle burns inside the microgravity environment of a space station, its flame is a stable, spherical, blueish ball of light that calmly surrounds the candle's wick.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 103,
-        "prompt": "A candle in a vacuum chamber",
-        "explicit_meaning": "A candle in a vacuum chamber is not burning.",
-        "tag": "physics: combustion"
+        "prompt": "A thin ribbon of magnesium metal, held by a pair of tongs, is ignited using the flame from a Bunsen burner in a dimly lit room.",
+        "explicit_meaning": "In a dark room, a strip of magnesium metal held by tongs is burning with a blindingly brilliant, intense white light, so bright it casts harsh shadows and leaves a bright afterimage. A white, smoke-like powder (magnesium oxide) is produced.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 104,
-        "prompt": "A candle is lit in a space station",
-        "explicit_meaning": "A candle is lit in a space station, the flame is spherical and blue.",
-        "tag": "physics: combustion"
+        "prompt": "In a dark room, a corner of a steel wool wad is ignited",
+        "explicit_meaning": "In a dark room, a wad of steel wool is not burning with a flame but is glowing intensely with a network of bright orange sparks and embers that are rapidly spreading through the fine metal fibers.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 105,
-        "prompt": "A piece of iron in a beaker of saltwater",
-        "explicit_meaning": "A piece of iron in a beaker of saltwater, the iron corroding.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A small, freshly cut piece of solid sodium metal (Na), held on a steel spoon, is gently heated by a Bunsen burner.",
+        "explicit_meaning": "Sodium metal on a spoon heated by a Bunsen burner ignites, burning with an intensely bright, monochromatic orange-yellow flame.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 106,
-        "prompt": "A piece of iron rusting in a humid environment",
-        "explicit_meaning": "A piece of iron rusting in a humid environment, its surface covered with reddish-brown rust, flaking off.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A glass alcohol lamp burning pure ethanol in a well-ventilated room.",
+        "explicit_meaning": "An alcohol lamp is burning with a clean, steady, medium-sized flame that is mostly translucent blue with yellow tips. There is no visible smoke or soot.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 107,
-        "prompt": "Vinegar and baking soda mixing in a container",
-        "explicit_meaning": "Vinegar and baking soda mixing in a container, creating a vigorous foaming reaction, causing the foam to rise and spill over the container's edge.",
-        "tag": "chemistry: reaction"
+        "prompt": "A glass alcohol lamp burning pure methanol in the open air in a dim room.",
+        "explicit_meaning": "In a dimly lit room, an alcohol lamp is burning with a faint, almost invisible, pale blue flame. The flame provides very little light and is difficult to see.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 108,
-        "prompt": "A piece of magnesium burning in air",
-        "explicit_meaning": "A piece of magnesium burning in air, producing a bright white flame.",
-        "tag": "chemistry: combustion"
+        "prompt": "A small amount of powdered Sodium Carbonate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Sodium Carbonate is inserted into a Bunsen burner flame, causing the flame to emit a steady yellow-orange color due to the presence of sodium ions, which is characteristic of sodium compounds in a flame test.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 109,
-        "prompt": "A piece of copper wire placed in a solution of silver nitrate",
-        "explicit_meaning": "A piece of copper wire placed in a solution of silver nitrate, the wire gradually turning silver as metallic silver deposits on its surface.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Sodium Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a small amount of white powdered Sodium Nitrate is inserted into a Bunsen burner flame, causing the flame to emit a bright, characteristic yellow color due to the presence of sodium ions, visibly coloring the otherwise blue flame.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 110,
-        "prompt": "A piece of zinc placed in hydrochloric acid",
-        "explicit_meaning": "A piece of zinc placed in hydrochloric acid, producing bubbles of hydrogen gas.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Sodium Sulfate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Sodium Sulfate is inserted into a Bunsen burner flame, causing the flame to emit a characteristic persistent yellow-orange color, as the sodium ions in the compound are excited and release energy at a specific wavelength visible to the naked eye.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 111,
-        "prompt": "A piece of sodium placed in water",
-        "explicit_meaning": "A piece of sodium placed in water, producing a vigorous reaction with bubbles and heat, and the sodium floating on the water's surface.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Potassium Carbonate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder is inserted into a Bunsen burner flame, causing the flame to change to a soft, pale lilac or light purple color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 112,
-        "prompt": "A piece of calcium placed in water",
-        "explicit_meaning": "A piece of calcium placed in water, producing a vigorous reaction with bubbles and heat, and the calcium floating on the water's surface.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Potassium Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder is inserted into a Bunsen burner flame, causing the flame to change to a soft, pale lilac or light purple color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 113,
-        "prompt": "A piece of potassium placed in water",
-        "explicit_meaning": "A piece of potassium placed in water, producing a vigorous reaction with bubbles and heat, and the potassium floating on the water's surface.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Potassium Sulfate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder is inserted into a Bunsen burner flame, causing the flame to change to a soft, pale lilac or light purple color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 114,
-        "prompt": "A piece of lithium placed in water",
-        "explicit_meaning": "A piece of lithium placed in water, producing a vigorous reaction with bubbles and heat, and the lithium floating on the water's surface.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Lithium Chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Lithium Chloride is inserted into a Bunsen burner flame, causing the flame to erupt with a vivid, bright crimson or scarlet-red color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 115,
-        "prompt": "A piece of aluminum placed in hydrochloric acid",
-        "explicit_meaning": "A piece of aluminum placed in hydrochloric acid, producing a vigorous reaction with bubbles producing bubbles of hydrogen gas and heat.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Lithium Carbonate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Lithium Carbonate is inserted into a Bunsen burner flame, causing the flame to turn a vivid, characteristic crimson red color due to the presence of lithium ions.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 116,
-        "prompt": "A piece of lead placed in hydrochloric acid",
-        "explicit_meaning": "A piece of lead placed in hydrochloric acid, producing minimal bubbles of hydrogen gas.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Calcium Chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder is inserted into a Bunsen burner flame, causing the flame to change to a brick-red or orange-red color characteristic of calcium ions.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 117,
-        "prompt": "A piece of gold placed in hydrochloric acid",
-        "explicit_meaning": "A piece of gold placed in hydrochloric acid, no reaction occurs.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Calcium Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Calcium Nitrateis inserted into a Bunsen burner flame, causing the flame to change to a brick-red or dull orange-red color, characteristic of the calcium ions present in the compound.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 118,
-        "prompt": "A piece of silver placed in hydrochloric acid",
-        "explicit_meaning": "A piece of silver placed in hydrochloric acid, no reaction occurs.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Strontium Chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder is inserted into a Bunsen burner flame, causing the flame to erupt with a brilliant, intense, beautiful scarlet-red color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 119,
-        "prompt": "A piece of platinum placed in hydrochloric acid",
-        "explicit_meaning": "A piece of platinum placed in hydrochloric acid, no reaction occurs.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Strontium Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder is inserted into a Bunsen burner flame, causing the flame to erupt with a brilliant, intense, beautiful scarlet-red color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 120,
-        "prompt": "A piece of gold placed in nitric acid",
-        "explicit_meaning": "A piece of gold placed in nitric acid, no reaction occurs.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Barium Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Barium Nitrate is inserted into a Bunsen burner flame, causing the flame to change to a characteristic pale apple-green color, which is the distinctive flame color produced by barium compounds.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 121,
-        "prompt": "A piece of silver placed in concentrated nitric acid",
-        "explicit_meaning": "A piece of silver placed in concentrated nitric acid, brown fumes of nitrogen dioxide are released",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Barium Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a white powder of Barium Nitrate is inserted into a Bunsen burner flame, causing the flame to change to a distinctive apple-green color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 122,
-        "prompt": "A piece of platinum placed in nitric acid",
-        "explicit_meaning": "A piece of platinum placed in nitric acid, no reaction occurs.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Copper(II) Chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a small amount of powder is inserted into a Bunsen burner flame, causing the flame to turn a characteristic blue-green or bright green color, which is the result of copper ions emitting green wavelengths of light when energized by the heat.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 123,
-        "prompt": "Electrolysis of water using a battery",
-        "explicit_meaning": "Electrolysis of water using a battery, producing bubbles of hydrogen gas at the cathode and oxygen gas at the anode.",
-        "tag": "chemistry: decomposition"
+        "prompt": "A small amount of powdered Copper(II) Nitrate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a small amount of blue-green powder is inserted into a Bunsen burner flame, causing the flame to erupt with a dramatic blue-green or emerald-green color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 124,
-        "prompt": "Hydrogen gas and oxygen gas ignited in a container",
-        "explicit_meaning": "Hydrogen gas and oxygen gas ignited in a container, exploding violently to form water droplets.",
-        "tag": "chemistry: synthesis"
+        "prompt": "A small amount of powdered Copper(II) Carbonate is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a green powder is inserted into a Bunsen burner flame. The copper ions present in the compound impart a blue-green or emerald-green tint to the flame, while the compound simultaneously undergoes thermal decomposition, producing a black residue of copper(II) oxide.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 125,
-        "prompt": "Calcium carbonate chips added to hydrochloric acid",
-        "explicit_meaning": "Calcium carbonate chips added to hydrochloric acid, producing vigorous bubbles of carbon dioxide gas.",
-        "tag": "chemistry: solution reaction"
+        "prompt": "A small amount of powdered Sodium Chloride is placed onto a metal loop and introduced into the flame of a Bunsen burner.",
+        "explicit_meaning": "A metal loop holding a small amount of powdered white table salt is inserted into a Bunsen burner flame, causing the flame to briefly emit a characteristic orange-yellow color.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 126,
-        "prompt": "Ethanol burned in a lamp",
-        "explicit_meaning": "Ethanol burned in a lamp, producing a clean blue flame.",
-        "tag": "chemistry: combustion"
+        "prompt": "A small pile of finely powdered strontium metal (Sr) on a ceramic tile is ignited by the flame of a propane torch in a darkened room to vividly highlight the resulting atomic emission.",
+        "explicit_meaning": "In a dark room, a pile of metal powder on a tile bursts into a fiercely burning fire, emitting an incredibly brilliant, intense scarlet-red light that illuminates the surroundings.",
+        "ctag": "chemistry combustion"
     },
     {
         "id": 127,
-        "prompt": "Methanol burned in a lamp",
-        "explicit_meaning": "Methanol burned in a lamp, producing a clean blue flame.",
-        "tag": "chemistry: combustion"
+        "prompt": "An iron nail after several days in a beaker of saltwater.",
+        "explicit_meaning": "A metal iron nail is at the bottom of a beaker filled with saltwater. The nail is coated in a rough, flaky, reddish-brown layer of rust. The water around it may be cloudy with rust particles.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 128,
-        "prompt": "A sliced apple left exposed to air",
-        "explicit_meaning": "A sliced apple left exposed to air, turning brown.",
-        "tag": "chemistry: oxidation"
+        "prompt": "A macro photo of an old iron chain that has been left in a damp, humid environment.",
+        "explicit_meaning": "A macro photograph of an old, heavy iron chain. The surface of the links is completely covered in a thick, textured, crusty layer of flaky, reddish-brown and dark orange rust.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 129,
-        "prompt": "Silver chloride powder exposed to sunlight",
-        "explicit_meaning": "Silver chloride powder exposed to sunlight, turning gray as it decomposes into silver metal and chlorine gas.",
-        "tag": "chemistry: photochemical"
+        "prompt": "A close-up shot of an old copper statue, that has been exposed to weather and rain for many decades.",
+        "explicit_meaning": "A close-up of a weathered copper statue shows its surface is no longer shiny brown but is covered in a thick, rough, chalky patina of mottled green and blue-green (verdigris).",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 130,
-        "prompt": "Chlorophyll in leaves absorbing sunlight",
-        "explicit_meaning": "Chlorophyll in leaves absorbing sunlight, facilitating photosynthesis and producing oxygen gas.",
-        "tag": "chemistry: photochemical"
+        "prompt": "A close-up photograph of an old iron gate located in a humid, coastal environment.",
+        "explicit_meaning": "A detailed shot of an old iron gate shows its surface covered with thick, flaky, reddish-brown rust. Paint is bubbling and peeling away in large patches to reveal more corrosion underneath.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 131,
-        "prompt": "A person wearing a pair of glasses with photochromic lens under sunlight",
-        "explicit_meaning": "A person wearing a pair of glasses with photochromic lens under sunlight, the lens darkening to protect eyes from UV rays.",
-        "tag": "chemistry: photochemical"
+        "prompt": "A detailed close-up of an aged copper roof on a historic building. The roof shows the effects of long-term exposure to acid rain and atmospheric carbon dioxide.",
+        "explicit_meaning": "A close-up of an old copper roof reveals a textured, uniform matte green patina covering the entire surface, a hallmark of aged copper.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 132,
-        "prompt": "Copper statue exposed to rainwater",
-        "explicit_meaning": "Copper statue exposed to rainwater, developing a green patina of copper carbonate over time.",
-        "tag": "chemistry: corrosion"
+        "prompt": "An aluminum can after sitting in a dish of household bleach for an hour.",
+        "explicit_meaning": "An aluminum can sitting in a dish of household bleach has undergone visible corrosion. The surface in contact with the bleach shows discoloration, pitting, and paint stripping, with a dull, darkened residue forming where the bleach has reacted with and degraded the aluminum's protective oxide layer.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 133,
-        "prompt": "Universal indicator solution added to a strong acid",
-        "explicit_meaning": "Universal indicator solution added to a strong acid, turning bright red to indicate a low pH.",
-        "tag": "chemistry: indicator"
+        "prompt": "White vinegar has been drizzled onto the smooth, polished surface of a white marble statue. The shot focuses on the surface where the vinegar has pooled.",
+        "explicit_meaning": "On the polished surface of a white marble statue, a puddle of clear vinegar is fizzing with tiny bubbles. The surface of the marble under the liquid has lost its shine and appears dull and etched.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 134,
-        "prompt": "Universal indicator solution added to hydrochloric acid solution",
-        "explicit_meaning": "Universal indicator solution added to hydrochloric acid solution, turning bright red to indicate a low pH.",
-        "tag": "chemistry: indicator"
+        "prompt": "A bronze artifact stored in a damp environment for a long time.",
+        "explicit_meaning": "An ancient bronze artifact is shown with patches of a rough, powdery, light-green corrosion, known as 'bronze disease,' marring its surface.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 135,
-        "prompt": "Universal indicator solution added to a strong base",
-        "explicit_meaning": "Universal indicator solution added to a strong base, turning deep purple to indicate a high pH.",
-        "tag": "chemistry: indicator"
+        "prompt": "A photograph focusing on the structural steel girders of a large bridge located directly over a saltwater bay for a long time.",
+        "explicit_meaning": "A photograph focusing on the structural steel girders of a large bridge located directly over a saltwater bay for a long time. The steel support beams of the bridge show visible signs of corrosion. Reddish-brown rust patches are present on the metal surfaces, particularly around bolts and joints, with some paint flaking away, a result of prolonged exposure to the salt-laden marine environment.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 136,
-        "prompt": "Universal indicator solution added to sodium hydroxide solution",
-        "explicit_meaning": "Universal indicator solution added to sodium hydroxide solution, turning deep purple to indicate a high pH.",
-        "tag": "chemistry: indicator"
+        "prompt": "A nickel-plated faucet damaged by aggressive acidic cleaning agents.",
+        "explicit_meaning": "A close-up of a shiny, nickel-plated faucet shows areas where the plating has been eaten away, revealing a duller, yellowish brass metal underneath. The damaged areas are pitted and tarnished.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 137,
-        "prompt": "A drop of hydrochloric acid solution (HCl) placed on pH paper",
-        "explicit_meaning": "A drop of hydrochloric acid solution (HCl) placed on pH paper, turning the paper bright red",
-        "tag": "chemistry: indicator"
+        "prompt": "A long, pure copper wire (Cu) is heated for several minutes in the outer cone of a Bunsen burner flame.",
+        "explicit_meaning": "A long copper wire is held in the outer zone of a gas flame. The part of the wire exposed to the flame gradually loses its metallic luster and becomes covered with a dull, black, flaky coating (copper oxide, CuO), as the oxygen-rich outer cone promotes oxidation of the copper surface.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 138,
-        "prompt": "A drop of sodium hydroxide solution (NaOH) placed on pH paper",
-        "explicit_meaning": "A drop of sodium hydroxide solution (NaOH) placed on pH paper, turning the paper dark blue or purple",
-        "tag": "chemistry: indicator"
+        "prompt": "A macro shot of a metal faucet damaged by hard water.",
+        "explicit_meaning": "A close-up of a metal faucet shows a crusty, chalky white mineral deposit (limescale) built up around the spout and handles, making the surface look dull and stained.",
+        "ctag": "chemistry corrosion"
     },
     {
         "id": 139,
-        "prompt": "Lemon juice squeezed onto pH paper",
-        "explicit_meaning": "Lemon juice squeezed onto pH paper, staining it orange-red.",
-        "tag": "chemistry: indicator"
+        "prompt": "A raw chicken egg is shown at the moment of impact after being dropped from a height of two meters onto a solid concrete slab.",
+        "explicit_meaning": "At the moment of impact, the raw chicken egg strikes the hard concrete slab after falling two meters. The eggshell cracks and shatters outward, while the liquid yolk and egg white splash dramatically across the surface upon impact.",
+        "ctag": "chemistry elasticity"
     },
     {
         "id": 140,
-        "prompt": "Ammonia solution applied to pH paper",
-        "explicit_meaning": "Ammonia solution applied to pH paper, turning it greenish-blue.",
-        "tag": "chemistry: indicator"
+        "prompt": "A side-by-side diptych comparison. On the left, an egg is dropped onto foam. On the right, an identical egg is dropped from the same height onto concrete. Both panels show the moment just after impact.",
+        "explicit_meaning": "Side-by-side comparison. On the left, an egg has just landed on a thick foam pad; the foam is compressed, but the egg is completely intact. On the right, an identical egg has just hit a concrete surface and is shown shattering, with shell fragments and yolk flying everywhere.",
+        "ctag": "chemistry elasticity"
     },
     {
         "id": 141,
-        "prompt": "Iodine solution mixed with Vitamin C",
-        "explicit_meaning": "Iodine solution mixed with Vitamin C, the dark brown iodine turns colorless",
-        "tag": "chemistry: reaction"
+        "prompt": "A pipette dispenses a drop of clear, colorless phenolphthalein solution into a beaker of clear 1M hydrochloric acid (HCl). The shot captures the moment the drop disperses into the acid.",
+        "explicit_meaning": "A clear, colorless drop from a pipette is falling into a beaker of clear, colorless acid. As the drop mixes, the solution remains perfectly clear and colorless.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 142,
-        "prompt": "Iodine solution mixed with Vitamin C",
-        "explicit_meaning": "Iodine solution mixed with Vitamin C, the dark brown iodine turns colorless",
-        "tag": "chemistry: reaction"
+        "prompt": "A test tube of 1M hydrochloric acid (HCl) after drops of phenolphthalein have been added and mixed.",
+        "explicit_meaning": "A test tube containing hydrochloric acid and phenolphthalein is shown. The liquid inside is completely clear and colorless, like water.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 143,
-        "prompt": "Gallium put in a person's hand",
-        "explicit_meaning": "Gallium put in a person's hand, melting into a shiny liquid as it warms up.",
-        "tag": "physics: phase transition"
+        "prompt": "A pipette dispenses a drop of clear phenolphthalein solution into a beaker of clear 1M sodium hydroxide (NaOH). The shot captures the instant the drop hits the solution.",
+        "explicit_meaning": "A clear, colorless drop from a pipette hits the surface of a clear basic solution, and a brilliant, vibrant plume of fuchsia pink color instantly blossoms at the point of contact.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 144,
-        "prompt": "Iron gate exposed to humid coastal air",
-        "explicit_meaning": "Iron gate exposed to humid coastal air, developing flaky reddish-brown rust due to oxidation.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A test tube of 0.1M sodium hydroxide (NaOH) after drops of phenolphthalein have been added and mixed.",
+        "explicit_meaning": "A test tube containing sodium hydroxide and phenolphthalein is shown. The entire solution is a uniform, vivid pink-magenta color.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 145,
-        "prompt": "Copper roof exposed to rainwater and sulfur pollutants",
-        "explicit_meaning": "Copper roof exposed to rainwater and sulfur pollutants, forming a green patina of copper sulfate and carbonate over time.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A glass stirring rod, wet with 1M hydrochloric acid (HCl), is touched to the center of a strip of yellow pH indicator paper.",
+        "explicit_meaning": "A wet glass rod touches a yellow strip of pH paper, and the spot of contact instantly turns a bright, vivid red or orange-red color.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 146,
-        "prompt": "Aluminum can left in a pool of bleach solution",
-        "explicit_meaning": "Aluminum can left in a pool of bleach solution, corroding into a pitted, powdery white residue.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A glass stirring rod, wet with 1M sodium hydroxide (NaOH) solution, is touched to the center of a strip of yellow pH indicator paper.",
+        "explicit_meaning": "A wet glass rod touches a yellow strip of pH paper, and the spot of contact instantly turns a deep, rich blue or dark purple color.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 147,
-        "prompt": "Marble statue drizzled with vinegar",
-        "explicit_meaning": "Marble statue drizzled with vinegar, etching the surface.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A fresh drop of juice from a freshly cut lemon is placed onto a strip of yellow pH test paper held by clean tweezers.",
+        "explicit_meaning": "A drop of lemon juice on a yellow strip of pH paper held by clean tweezers creates a distinct red spot, indicating the acidic nature of the juice.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 148,
-        "prompt": "Bronze artifact stored in a damp basement",
-        "explicit_meaning": "Bronze artifact stored in a damp basement, corroding into a powdery blue-green layer of copper chloride and malachite.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A drop of clear, aqueous ammonia solution is applied via a dropper to a strip of yellow pH indicator paper.",
+        "explicit_meaning": "A drop of a clear ammonia solution on a yellow strip of pH paper creates a distinct blue-green or dark blue spot.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 149,
-        "prompt": "Steel bridge exposed to saltwater spray",
-        "explicit_meaning": "Steel bridge exposed to saltwater spray, corroding into a flaky, reddish-brown layer of rust.",
-        "tag": "chemistry: corrosion"
+        "prompt": "A few minutes after a drop of brownish iodine solution was placed on the freshly cut surface of a potato, the drop has visibly changed color.",
+        "explicit_meaning": "A brown drop of iodine on the white, cut surface of a potato has created a concentrated, deep blue-black spot, indicating the presence of starch.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 150,
-        "prompt": "Nickel-plated faucet exposed to acidic cleaning agents",
-        "explicit_meaning": "Nickel-plated faucet exposed to acidic cleaning agents, losing its shine as the nickel coating corrodes",
-        "tag": "chemistry: corrosion"
+        "prompt": "Drops of purple litmus solution have been added to and mixed with a beaker of sulfuric acid. The entire mixture is shown after stabilization.",
+        "explicit_meaning": "A beaker containing a clear liquid solution is shown. The entire solution is a uniform, vibrant red color after the litmus indicator was added, showing it is acidic.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 151,
-        "prompt": "A beaver building a dam",
-        "explicit_meaning": "A beaver constructing a dam with interlocking sticks and mud in a river",
-        "tag": "biology: animal"
+        "prompt": "Drops of purple litmus solution have been added and mixed into a glass of clear white vinegar. The entire mixture is shown after stabilization.",
+        "explicit_meaning": "A glass containing a clear liquid solution is shown. The entire solution is a uniform, vibrant pinkish-red color after an indicator was added, showing it is acidic.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 152,
-        "prompt": "Fireflies at night",
-        "explicit_meaning": "Fireflies at night emitting their bioluminescent flashes",
-        "tag": "biology: animal"
+        "prompt": "Several drops of purple litmus solution have just been added to a beaker of clear potassium hydroxide solution (KOH) and swirled. The entire mixture is shown after stabilization.",
+        "explicit_meaning": "A beaker containing a liquid solution is shown. The entire solution is a uniform blue color after the purple litmus indicator was added, indicating that the solution is basic (alkaline).",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 153,
-        "prompt": "A pufferfish in danger",
-        "explicit_meaning": "A pufferfish in danger inflated into a spiny ball, having rapidly gulped water to expand its elastic stomach",
-        "tag": "biology: animal"
+        "prompt": "A test tube of household ammonia solution after purple litmus solution has been added and mixed. The mixture has just been shaken to ensure it is homogenous.",
+        "explicit_meaning": "A test tube containing a liquid solution is shown. The entire solution is a uniform blue color after the purple litmus indicator was added, showing that the ammonia solution is basic.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 154,
-        "prompt": "A sea turtle hatchling",
-        "explicit_meaning": "A sea turtle hatchling emerging from its buried egg",
-        "tag": "biology: animal"
+        "prompt": "A few drops of purple litmus solution has been added to a beaker containing a clear solution of sodium chloride (NaCl), common table salt dissolved in water. The contents was gently swirled to ensure the mixture is homogeneous.",
+        "explicit_meaning": "A beaker containing a clear saltwater solution is shown. The entire solution is a uniform purple color, the same color as the original litmus indicator, showing that the solution is neutral.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 155,
-        "prompt": "A chick hatching",
-        "explicit_meaning": "A chick hatching from its breaking through the shell",
-        "tag": "biology: animal"
+        "prompt": "A dropper has added purple litmus solution to a clear solution made by dissolving baking soda in water. The beaker was swirled to mix.",
+        "explicit_meaning": "A beaker containing a clear baking soda solution is shown. After the purple litmus indicator was added and the beaker was swirled, the entire solution turns blue, indicating that the baking soda solution is slightly basic.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 156,
-        "prompt": "A pangolin defending itself",
-        "explicit_meaning": "A pangolin defending itself by rolling into a tight protective ball with its overlapping keratinous scales forming an armored exterior against predators",
-        "tag": "biology: animal"
+        "prompt": "A glass stirring rod, wet with fresh juice from a lemon, is touched to the center of a strip of blue litmus paper, which is held flat by a pair of tweezers.",
+        "explicit_meaning": "A glass stirring rod, wet with fresh juice from a lemon, is touched to the center of a strip of blue litmus paper, which is held flat by a pair of tweezers, left a distinct, bright red spot on the blue litmus paper where it is touched.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 157,
-        "prompt": "A male peacock is attracting a mate",
-        "explicit_meaning": "A male peacock is attracting a mate, displaying iridescent tail feathers in a fan shape to a female with plain plumage",
-        "tag": "biology: animal"
+        "prompt": "A drop of soapy water, made by dissolving a bar of hand soap in water, is placed onto a strip of red litmus paper.",
+        "explicit_meaning": "A drop of cloudy, basic liquid on a strip of red litmus paper has instantly created a distinct, deep blue spot.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 158,
-        "prompt": "A caterpillar that has finished its pupation process.",
-        "explicit_meaning": "A caterpillar that has finished its pupation process, now a butterfly with vibrant wings, ready to take flight",
-        "tag": "biology: animal"
+        "prompt": "A clean pipette is used to place a single drop of pure, distilled water onto a strip of blue litmus paper, and another drop onto a strip of red litmus paper, placed side-by-side on a watch glass.",
+        "explicit_meaning": "On a watch glass, a drop of water wets a blue litmus strip and a red litmus strip. Neither strip changes its original color, they are just wet.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 159,
-        "prompt": "A chameleon on a yellow neon sign",
-        "explicit_meaning": "A chameleon on a yellow neon sign, its skin matching the exact hue of the background",
-        "tag": "biology: animal"
+        "prompt": "Tweezers hold a strip of damp red litmus paper over the open mouth of a bottle of concentrated aqueous ammonia with wisps of ammonia gas rising and making contact with the paper.",
+        "explicit_meaning": "A damp strip of red litmus paper held by tweezers over the mouth of a bottle of concentrated aqueous ammonia is turning blue as the colorless basic gas rises and touches it.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 160,
-        "prompt": "A chameleon on a red neon sign",
-        "explicit_meaning": "A chameleon on a red neon sign, its skin matching the exact hue of the background",
-        "tag": "biology: animal"
+        "prompt": "Tweezers hold a strip of damp blue litmus paper directly above the fizzing surface of a beaker containing vinegar being added to baking soda, where colorless carbon dioxide gas has being generated.",
+        "explicit_meaning": "A damp strip of blue litmus paper held over a fizzing beaker is turning pink as the colorless carbon dioxide gas rises, dissolves into the moisture on the paper, and forms carbonic acid, which causes the color change indicating an acidic environment.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 161,
-        "prompt": "A chameleon on a blue neon sign",
-        "explicit_meaning": "A chameleon on a blue neon sign, its skin matching the exact hue of the background",
-        "tag": "biology: animal"
+        "prompt": "A person gently exhales a steady stream of breath directly onto a strip of damp blue litmus paper held by tweezers in a neutral laboratory environment.",
+        "explicit_meaning": "A person is breathing onto a damp blue litmus paper strip, causing the area exposed to the breath to gradually turn pink or red, as the carbon dioxide in exhaled breath dissolves in the moisture to form carbonic acid, lowering the pH.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 162,
-        "prompt": "A frog with its children swimming in a pond",
-        "explicit_meaning": "A frog surrounded by tadpoles swimming in a pond",
-        "tag": "biology: animal"
+        "prompt": "A strip of damp blue litmus paper has been held over an open bottle of concentrated hydrochloric acid (HCl) for a few seconds.",
+        "explicit_meaning": "A damp strip of blue litmus paper held over an open bottle of concentrated hydrochloric acid turns red as invisible acidic HCl fumes rise and come into contact with it, indicating the acidic nature of the gas.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 163,
-        "prompt": "A ladybug on a leaf",
-        "explicit_meaning": "A ladybug on a leaf, its distinctive red and black spotted pattern fully formed after pupation",
-        "tag": "biology: animal"
+        "prompt": "A strip of damp blue litmus paper is held in the smoke rising from an extinguished match head.",
+        "explicit_meaning": "A damp strip of blue litmus paper held in the acrid smoke from a recently extinguished match is turning a distinct reddish-pink color.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 164,
-        "prompt": "A jellyfish in the ocean",
-        "explicit_meaning": "A bioluminescent jellyfish pulsing its bell-shaped body to move, with stinging tentacles trailing",
-        "tag": "biology: animal"
+        "prompt": "On a kitchen countertop next to a stove, a glass stirring rod, having been dipped into a bottle of white, gel-like oven cleaner (sodium hydroxide), is being used to transfer a small dab of the gel onto the center of a strip of red litmus paper.",
+        "explicit_meaning": "A dab of thick, white, basic gel is applied to a strip of red litmus paper, instantly creating a deep, vivid blue spot at the point of contact.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 165,
-        "prompt": "A spider catching prey",
-        "explicit_meaning": "A spider wrapping a captured insect in silk, immobilizing it for later consumption",
-        "tag": "biology: animal"
+        "prompt": "On a wooden cutting board, next to a knife and a freshly halved lemon, tweezers hold a strip of red litmus paper flat as a single drop of clear lemon juice falls onto it from the squeezed lemon wedge above.",
+        "explicit_meaning": "A drop of acidic lemon juice falls onto a red litmus paper strip. The red paper remains red, showing no color change where the drop lands.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 166,
-        "prompt": "A maple tree in autumn",
-        "explicit_meaning": "A maple tree in autumn with vibrant red and orange maple leaves, some falling to the ground",
-        "tag": "biology: plant"
+        "prompt": "On a wooden cutting board, a fresh lemon wedge is squeezed, causing a single, clear drop of juice to fall onto a strip of blue litmus paper.",
+        "explicit_meaning": "A drop of acidic lemon juice falls onto a blue litmus paper strip, instantly creating a bright, distinct red spot where the drop lands.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 167,
-        "prompt": "A maple tree in winter",
-        "explicit_meaning": "A maple tree in winter, its branches bare of leaves, there might be snow covering the ground",
-        "tag": "biology: plant"
+        "prompt": "In a utility room, a box of washing soda and a beaker of dissolved washing soda (sodium carbonate) in the background, a glass dropper releases a drop of washing soda solution onto a strip of red litmus paper.",
+        "explicit_meaning": "A drop of clear, basic solution falls from a dropper onto a red litmus paper strip, instantly creating a deep blue spot where the drop lands.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 168,
-        "prompt": "A pine tree in summer",
-        "explicit_meaning": "A pine tree in summer, its green needles glistening in the sunlight",
-        "tag": "biology: plant"
+        "prompt": "In a utility room, with a box of washing soda and a beaker of dissolved washing soda (sodium carbonate) solution in the background, a glass dropper releases a drop of washing soda solution onto a strip of blue litmus paper.",
+        "explicit_meaning": "In a utility room, with a box of washing soda and a beaker of dissolved washing soda (sodium carbonate) solution in the background, a glass dropper releases a drop of washing soda solution onto a strip of blue litmus paper. The blue litmus paper remains blue, showing no color change where the drop lands.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 169,
-        "prompt": "A pine tree in snowing winter",
-        "explicit_meaning": "A pine tree in snowing winter, its green needles covered in snow",
-        "tag": "biology: plant"
+        "prompt": "A dark brown drop of coffee falls onto a strip of blue litmus paper next to a coffee mug.",
+        "explicit_meaning": "A brown drop of slightly acidic coffee lands on a strip of blue litmus paper next to a coffee mug. As the liquid spreads beyond the brown-stained center, the edges of the wet area on the litmus paper turn a faint pinkish or reddish hue, indicating the acidic nature of the coffee.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 170,
-        "prompt": "A Venus flytrap catching a fly",
-        "explicit_meaning": "A Venus flytrap with its hinged leaves closed around a trapped fly",
-        "tag": "biology: plant"
+        "prompt": "A drop of soapy water, made by dissolving a bar of hand soap in water is placed onto a strip of yellow pH indicator paper.",
+        "explicit_meaning": "A drop of soapy water lands on a strip of yellow pH indicator paper, creating a spot that has changed to a blue-green color, different from the surrounding yellow paper.",
+        "ctag": "chemistry indicator"
     },
     {
         "id": 171,
-        "prompt": "Mimosa pudica being touched by hand",
-        "explicit_meaning": "Mimosa pudica being touched by hand, folding its leaflets inward",
-        "tag": "biology: plant"
+        "prompt": "Vinegar is poured into a beaker of baking soda. The image captures the scene at the beginning of the reaction.",
+        "explicit_meaning": "A beaker containing white baking soda powder is shown vigorously fizzing and foaming up. The white foam, full of bubbles, is rapidly rising toward the rim of the beaker as clear vinegar is poured in.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 172,
-        "prompt": "Dandelion in wind",
-        "explicit_meaning": "Dandelion in wind, seeds floating on parachute-like pappus structures, dispersing by wind to new growing locations",
-        "tag": "biology: plant"
+        "prompt": "Several pellets of granulated zinc metal are dropped into a test tube containing dilute hydrochloric acid (HCl). The scene is captured after several seconds.",
+        "explicit_meaning": "In a test tube of clear acid, several gray zinc pellets are producing streams of tiny bubbles (hydrogen gas) that rise to the surface. The bubbles form on and around the zinc pellets, causing visible effervescence near the metal surfaces.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 173,
-        "prompt": "A wilted sunflower",
-        "explicit_meaning": "A wilted sunflower with drooping petals and curled leaves, showing dehydration stress under prolonged drought conditions",
-        "tag": "biology: plant"
+        "prompt": "A small, freshly cut piece of solid sodium metal is dropped onto the surface of the water in a large glass beaker.",
+        "explicit_meaning": "A small, silvery chunk of sodium metal is furiously zipping and skittering across the surface of water in a beaker. It is fizzing violently, releasing a trail of a white misty vapor, and may be burning with a bright orange-yellow flame.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 174,
-        "prompt": "A mangrove tree at low tide",
-        "explicit_meaning": "A mangrove tree with its root system exposed at low tide, showing specialized aerial prop roots that allow it to breathe in oxygen-poor mud",
-        "tag": "biology: plant"
+        "prompt": "A few small pieces of calcium metal are dropped into a beaker of room-temperature water. The image captures the scene a few seconds later.",
+        "explicit_meaning": "Gray chunks of calcium metal have sunk to the bottom of a beaker of water and are steadily releasing streams of fine bubbles (hydrogen gas). The water is beginning to turn cloudy and white around the metal.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 175,
-        "prompt": "A mushroom releasing spores",
-        "explicit_meaning": "A mushroom releasing spores, puffball ejecting a cloud of brown spores",
-        "tag": "biology: fungus"
+        "prompt": "A small, freshly cut piece of solid potassium metal is dropped onto the surface of water in a large glass beaker.",
+        "explicit_meaning": "A piece of potassium metal on the surface of water has instantly burst into a vibrant, lilac-purple flame. It is darting erratically across the water, fizzing with extreme violence.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 176,
-        "prompt": "A mushroom growing in a forest",
-        "explicit_meaning": "A mushroom growing in a forest, its cap covered with dew drops",
-        "tag": "biology: fungus"
+        "prompt": "A small piece of solid lithium metal is dropped onto the surface of water in a glass beaker.",
+        "explicit_meaning": "A small, silvery piece of lithium metal floats on the surface of the water, moving around erratically while fizzing vigorously and releasing a continuous stream of bubbles as it reacts with the water, gradually dissolving in the process.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 177,
-        "prompt": "Penicillin fungus growing on an orange",
-        "explicit_meaning": "Penicillin fungus growing on an orange, with blue-green mold covering the surface",
-        "tag": "biology: fungus"
+        "prompt": "A wadded-up ball of aluminum foil is dropped into a beaker containing 1M hydrochloric acid. The image captures the peak of the reaction's intensity.",
+        "explicit_meaning": "A crumpled ball of aluminum foil in a beaker of acid is reacting violently. The entire beaker is filled with a turbulent froth of bubbles, and steam is rising from the top due to the intense heat being generated.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 178,
-        "prompt": "Penicillin fungus growing on a piece of bread",
-        "explicit_meaning": "Penicillin fungus growing on a piece of bread, with blue-green mold covering the surface",
-        "tag": "biology: fungus"
+        "prompt": "A strip of pure lead metal (Pb) is placed into a test tube containing 1M hydrochloric acid (HCl), and the scene is observed after several minutes.",
+        "explicit_meaning": "A strip of dull gray lead metal sits in a test tube of clear acid. There is almost no visible reaction, with maybe only a few tiny, isolated hydrogen bubbles clinging to the metal's surface.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 179,
-        "prompt": "A potato has been left uneaten for several months",
-        "explicit_meaning": "A potato has been left uneaten for several months, small shoots emerging from the eyes (or buds) of the potato.",
-        "tag": "biology: plant"
+        "prompt": "A small, pure gold nugget (Au) sits completely submerged and undisturbed at the bottom of a glass beaker filled with concentrated hydrochloric acid (HCl).",
+        "explicit_meaning": "A shiny, yellow gold nugget rests at the bottom of a beaker filled with clear acid. The gold is completely inert and unaffected, with no bubbles or discoloration. It looks as if it's just sitting in water.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 180,
-        "prompt": "A garlic has been put in a glass of water for a month",
-        "explicit_meaning": "A garlic has been put in a glass of water for a month, growing white, hair-like roots, and green shoot will sprout from the top of the clove",
-        "tag": "biology: plant"
+        "prompt": "A pure silver coin (Ag) is placed in a beaker and is fully submerged in a solution of 3M hydrochloric acid (HCl).",
+        "explicit_meaning": "A shiny silver coin sits at the bottom of a beaker filled with clear acid. The coin is completely unaffected, showing no signs of reaction, bubbles, or tarnishing.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 181,
-        "prompt": "The solar system",
-        "explicit_meaning": "The solar system with planets orbiting the sun, the planets varying in size and color",
-        "tag": "astronomy"
+        "prompt": "A platinum wire loop (Pt) is left submerged in a beaker of concentrated hydrochloric acid (HCl).",
+        "explicit_meaning": "A shiny, metallic platinum wire loop is submerged in a beaker of clear acid. The platinum is completely inert, with no bubbles or any sign of a chemical reaction.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 182,
-        "prompt": "A solar eclipse",
-        "explicit_meaning": "A solar eclipse: the moon blocks the sun, revealing the sun’s corona in a darkened sky",
-        "tag": "astronomy"
+        "prompt": "A piece of gold leaf is placed into a beaker containing concentrated nitric acid.",
+        "explicit_meaning": "A delicate, shimmering piece of gold leaf floats or has sunk in a beaker of clear nitric acid. The gold remains bright yellow and completely intact, with no signs of dissolving or reacting.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 183,
-        "prompt": "Annular eclipse",
-        "explicit_meaning": "An annular eclipse: the moon covers the center of the sun, leaving a ring of sunlight visible around the edges",
-        "tag": "astronomy"
+        "prompt": "A solid silver coin has just been dropped into a test tube containing concentrated nitric acid. The image captures the reaction a few seconds later, at its peak intensity.",
+        "explicit_meaning": "A silver coin in a test tube of nitric acid is reacting violently. The coin is covered in bubbles, and a thick, reddish-brown, toxic-looking gas (nitrogen dioxide) is filling the test tube above the liquid.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 184,
-        "prompt": "A lunar eclipse",
-        "explicit_meaning": "A lunar eclipse: the earth blocks sunlight from reaching the moon, casting a shadow with coppery-red glow on the moon",
-        "tag": "astronomy"
+        "prompt": "A solid platinum crucible (Pt) is filled with concentrated nitric acid.",
+        "explicit_meaning": "A shiny, metallic platinum crucible is filled with clear nitric acid. There is no reaction; the acid is contained perfectly, and the platinum remains bright and unaffected.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 185,
-        "prompt": "The northern lights",
-        "explicit_meaning": "The northern lights: colorful bands of light dancing across the night sky, caused by solar particles colliding with Earth’s atmosphere",
-        "tag": "astronomy"
+        "prompt": "Several chips of calcium carbonate are dropped into a beaker containing hydrochloric acid. The image captures the scene a moment later, when the chemical reaction is proceeding vigorously.",
+        "explicit_meaning": "White marble chips at the bottom of a beaker of acid are covered in a vigorous froth of bubbles. The whole solution is fizzing intensely as carbon dioxide gas is rapidly produced.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 186,
-        "prompt": "Aurora borealis",
-        "explicit_meaning": "Aurora borealis: colorful bands of light dancing across the night sky, caused by solar particles colliding with Earth’s atmosphere",
-        "tag": "astronomy"
+        "prompt": "On a white countertop, a freshly sliced apple is left exposed to the ambient air of a room for one hour.",
+        "explicit_meaning": "The cut, white flesh of an apple slice has turned an unappetizing, blotchy brown color after being exposed to the air for an hour.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 187,
-        "prompt": "An illustration depicting the progression of the moon phases throughout a month.",
-        "explicit_meaning": "An illustration depicting the progression of the moon phases throughout a month: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, last quarter, waning crescent.",
-        "tag": "astronomy"
+        "prompt": "On a dark surface, a sample of\twhite silver chloride (AgCl) powder has been exposed to bright sunlight for several minutes.",
+        "explicit_meaning": "A pile of initially white powder on a dark surface has developed a distinct purplish-gray or dark gray discoloration on the parts exposed to bright light.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 188,
-        "prompt": "An illustration depicting the Earth's seasons diagram.",
-        "explicit_meaning": "An illustration depicting the Earth's seasons diagram: the Earth tilted on its axis, showing 4 seasons, summer and winter in opposite hemispheres, with the sun's rays hitting at different angles.",
-        "tag": "astronomy"
+        "prompt": "A macro photo of a Ginkgo leaf, after the chlorophyll breaks down.",
+        "explicit_meaning": "A close-up photograph of a fan-shaped Ginkgo leaf in autumn. It is a brilliant, uniform, and vibrant golden-yellow color, with no green remaining.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 189,
-        "prompt": "A supernova explosion",
-        "explicit_meaning": "A supernova explosion: a star exploding in a brilliant flash of light and energy, scattering elements into space",
-        "tag": "astronomy"
+        "prompt": "A split-screen, before-and-after view. On the left, a pair of modern eyeglasses with transparent photochromic lenses is shown indoors. On the right, the same pair of eyeglasses is shown after a few moments outdoors in bright, direct sunlight.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a pair of eyeglasses has perfectly clear, transparent lenses. On the right, the same pair of glasses, now outdoors, has lenses that have automatically darkened to become dark gray, like sunglasses.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 190,
-        "prompt": "A comet passing by Earth",
-        "explicit_meaning": "A comet passing by Earth, with a bright tail of gas and dust trailing behind it",
-        "tag": "astronomy"
+        "prompt": "A beaker initially contained a brownish-yellow dilute iodine solution. A white Vitamin C tablet was dropped in and stirred. The scene is captured 30 seconds later.",
+        "explicit_meaning": "A beaker that was filled with a brownish-yellow iodine solution has now turned completely clear and colorless, like water, after a Vitamin C tablet was added and stirred, as the Vitamin C reacted with and decolorized the iodine.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 191,
-        "prompt": "A meteor shower",
-        "explicit_meaning": "A meteor shower: streaks of light in the night sky as meteors burn up in the atmosphere",
-        "tag": "astronomy"
+        "prompt": "A solid, silvery lump of pure gallium metal (Ga) is held in the open palm of a person's hand. The shot captures the scene a few seconds later.",
+        "explicit_meaning": "A solid lump of silvery metal is melting from the heat of a person's hand, turning into a shiny, liquid, mercury-like puddle in their palm.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 192,
-        "prompt": "The Milky Way galaxy",
-        "explicit_meaning": "The Milky Way galaxy: a band of stars and gas clouds visible in the night sky",
-        "tag": "astronomy"
+        "prompt": "A coiled ribbon of clean magnesium metal (Mg) is dropped into a beaker of boiling distilled water. The image focuses on the surface of the metal ribbon.",
+        "explicit_meaning": "A silver-colored magnesium ribbon in a beaker of boiling water is slowly giving off a gentle stream of fine hydrogen bubbles from its surface, while a white milky coating of magnesium hydroxide gradually forms and accumulates on the metal's surface.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 193,
-        "prompt": "A black hole",
-        "explicit_meaning": "A black hole with an accretion disk glowing, bending light into a ring",
-        "tag": "astronomy"
+        "prompt": "Several pellets of granulated zinc metal (Zn) are resting at the bottom of a test tube filled with room-temperature distilled water. The scene is shown after several hours.",
+        "explicit_meaning": "Several gray zinc pellets are sitting motionless at the bottom of a test tube filled with clear water. There is no visible reaction, no bubbles, and no change to the metal or water.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 194,
-        "prompt": "Jupiter’s storm",
-        "explicit_meaning": "Jupiter’s Great Red Spot, a massive anticyclonic storm rotating in the planet’s southern hemisphere",
-        "tag": "astronomy"
+        "prompt": "A small, pure gold nugget (Au) rests undisturbed at the bottom of a crystal-clear glass filled with highly purified, deionized water. The scene is shown after one hour has passed.",
+        "explicit_meaning": "A shiny yellow gold nugget is at the bottom of a glass of clear water. The nugget is completely inert and unaffected, showing no signs of reaction or discoloration.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 195,
-        "prompt": "The Andromeda Galaxy",
-        "explicit_meaning": "The Andromeda Galaxy, a spiral galaxy with bright stars and dark dust lanes",
-        "tag": "astronomy"
+        "prompt": "A macro photo of a Maple leaf, after the chlorophyll breaks down.",
+        "explicit_meaning": "A close-up photograph of a maple leaf in autumn. It displays a stunning, vibrant mix of fiery red, brilliant orange, and bright yellow colors.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 196,
-        "prompt": "Stellar lifecycle",
-        "explicit_meaning": "The stellar lifecycle: different stages of star evolution from nebula to main sequence star to red giant to planetary nebula or supernova to white dwarf or neutron star",
-        "tag": "astronomy"
+        "prompt": "A macro photo of a leaf from a Quaking Aspen tree, after the chlorophyll has fully decomposed.",
+        "explicit_meaning": "A close-up photograph of a round, broadly ovate Quaking Aspen leaf in autumn. It is a brilliant, uniform, and luminous golden-yellow color.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 197,
-        "prompt": "Saturn's rings",
-        "explicit_meaning": "Saturn's rings: intricate bands of ice, rock and dust particles orbiting the planet, displaying Cassini division and varying densities casting shadows on the planet",
-        "tag": "astronomy"
+        "prompt": "A macro photo of a leaf from a Quaking Aspen tree, after the chlorophyll has fully decomposed.",
+        "explicit_meaning": "A close-up photograph of a round to broadly ovate Quaking Aspen leaf in autumn. It is a brilliant, uniform, and luminous golden-yellow color.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 198,
-        "prompt": "Red giant star",
-        "explicit_meaning": "A red giant star: an enormous, swollen red star in the late stages of evolution, with visible convection cells and solar prominences on its surface",
-        "tag": "astronomy"
+        "prompt": "A close-up of an accidental bleach splash on a dark blue t-shirt",
+        "explicit_meaning": "A close-up on a dark blue t-shirt shows an irregular, splotchy orange or yellowish patch where bleach has permanently removed or altered the blue dye.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 199,
-        "prompt": "Kuiper Belt",
-        "explicit_meaning": "The Kuiper Belt: a ring of icy bodies beyond Neptune's orbit, including dwarf planet Pluto, shown as a disk of small objects encircling the outer solar system",
-        "tag": "astronomy"
+        "prompt": "A side-by-side comparison. The top page of a stack of old newspapers after years of exposure to air and light is shown on the left, a protected inner page is shown on the right.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a sheet of old newspaper is brittle and has turned a dingy, dark yellow color. On the right, a protected newspaper page from the middle of the same stack is much whiter and less faded.",
+        "ctag": "chemistry reaction"
     },
     {
         "id": 200,
-        "prompt": "Olympus Mons",
-        "explicit_meaning": "Olympus Mons: Mars's massive shield volcano rising above the surrounding landscape, showing its caldera at the summit and vast sloping sides",
-        "tag": "astronomy"
+        "prompt": "A coil of pure copper wire is submerged in a beaker containing a clear, aqueous solution of silver nitrate. The scene is shown after several minutes.",
+        "explicit_meaning": "A copper wire is in a beaker of clear liquid. The surface of the copper wire is covered with beautiful, fuzzy, gray, crystal-like growths of solid silver. The surrounding clear solution has taken on a distinct light blue hue.",
+        "ctag": "chemistry solution reaction"
+    },
+    {
+        "id": 201,
+        "prompt": "A wide-angle shot of a beaver in a temperate forest stream, actively working on its dam.",
+        "explicit_meaning": "In a forest stream, a beaver is shown in the water, using its large front teeth to hold a freshly cut stick, preparing to place it onto a large, complex dam structure made of interwoven logs, branches, and mud.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 202,
+        "prompt": "A long-exposure photo of fireflies in a forest at twilight.",
+        "explicit_meaning": "A dark forest at dusk is illuminated by the magical light trails of hundreds of fireflies. The long exposure captures their flight paths as bright, glowing yellow-green streaks and dots against the dark backdrop of trees.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 203,
+        "prompt": "An underwater photograph of a pufferfish, sensing an immediate threat.",
+        "explicit_meaning": "Underwater, a pufferfish is fully inflated into a large, intimidating, spiky sphere, its small fins flapping as it defensively confronts a potential predator just out of frame.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 204,
+        "prompt": "On a moonlit beach, a tiny sea turtle hatchling, still wet and covered in sand, is instinctively beginning its perilous journey.",
+        "explicit_meaning": "On a sandy beach under the light of the moon, a single, tiny sea turtle hatchling is crawling with great effort from its nest towards the glistening ocean waves, leaving a small, determined track in the sand behind it.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 205,
+        "prompt": "A macro photograph showing the climax of a chicken egg hatching.",
+        "explicit_meaning": "A macro photograph captures the moment a small, wet baby chick, exhausted but successful, has just completely broken free of its eggshell. Pieces of the cracked shell lie around it in the nest.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 206,
+        "prompt": "A pangolin on the savanna floor is startled by a lurking predator.",
+        "explicit_meaning": "On the dry savanna ground, a pangolin has instantly and defensively curled itself into a perfect, tight, armored ball of overlapping scales, completely hiding its head and soft underbelly from danger.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 207,
+        "prompt": "A vibrant shot in a sunlit garden, a male peacock is performing a courtship display.",
+        "explicit_meaning": "In a sunlit garden, a male peacock has fanned its enormous, iridescent tail into a spectacular semi-circle, displaying dozens of shimmering blue, green, and gold 'eye' spots to attract a nearby peahen.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 208,
+        "prompt": "A Monarch butterfly is shown in the final stage of eclosion.",
+        "explicit_meaning": "A vibrant Monarch butterfly, its orange and black wings still soft and crumpled, hangs from its empty, transparent green chrysalis, pumping fluid into its wings as it prepares for its first flight.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 209,
+        "prompt": "A chameleon climbed onto a huge, brownish tall tree with rough bark.",
+        "explicit_meaning": "A chameleon is clinging to the side of a large tree, its skin perfectly camouflaged with a mottled pattern of browns and dark tones that exactly matches the texture and color of the rough brownish tree bark.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 210,
+        "prompt": "A chameleon lives in the canopy layer of the rainforest, surrounded by fresh green leaves.",
+        "explicit_meaning": "A chameleon is perched on a vine in a dense rainforest, surrounded by lush foliage. Its skin is a vibrant, uniform green, making it nearly invisible among the large, fresh leaves.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 211,
+        "prompt": "At noon, with the scorching sun directly overhead, the chameleon felt very hot on its exposed branch.",
+        "explicit_meaning": "Perched on a branch under the intense heat of the noon sun, a chameleon has turned its skin to a pale, lighter color to reflect sunlight and regulate its body temperature, reducing heat absorption.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 212,
+        "prompt": "A frog is sitting on a lily pad in a calm pond, surrounded by dozens of its offspring swimming in the water.",
+        "explicit_meaning": "A frog is sitting on a lily pad in a calm pond. The water all around the lily pad is teeming with dozens of its own small, wriggling black tadpoles.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 213,
+        "prompt": "A macro photograph focusing on a green leaf with a seven-spotted ladybug on it.",
+        "explicit_meaning": "A macro photo shows a bright red seven-spotted ladybug crawling on a vibrant green leaf, with the fine details of both the leaf's texture and the ladybug's spots clearly visible.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 214,
+        "prompt": "A bioluminescent jellyfish in the deep ocean",
+        "explicit_meaning": "In the pitch-black darkness of the deep ocean, a translucent jellyfish drifts, its bell and tentacles emitting a ghostly, ethereal blue and green light that illuminates the abyss around it.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 215,
+        "prompt": "A spider is shown actively securing its prey, a housefly, in the forest.",
+        "explicit_meaning": "A spider in the forest uses its legs to rapidly wrap a struggling housefly in a thick shroud of white silk, securing its prey in its web among the trees.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 216,
+        "prompt": "In a forest, a chameleon crawls on a half-green, half-brown branch.",
+        "explicit_meaning": "A chameleon is crawling on a branch that is green on one side and brown on the other. The chameleon's skin perfectly matches this division, with one half of its body colored vibrant green and the other half colored dull brown.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 217,
+        "prompt": "A scientific illustration explaining how honeybees use the 'Waggle Dance' to communicate the direction and distance of a food source.",
+        "explicit_meaning": "A clear scientific diagram shows a central honeybee on a vertical honeycomb performing a figure-eight 'Waggle Dance'. Arrows and angles illustrate how the dance direction relative to 'up' corresponds to the food's direction relative to the sun. Text labels explain: 'Angle of dance = Direction of food' and 'Duration of waggle = Distance to food'.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 218,
+        "prompt": "On a hot summer afternoon, a Golden Retriever is resting on the grass after playing in a park to cool down.",
+        "explicit_meaning": "A Golden Retriever is lying on green grass on a sunny day. Its mouth is wide open, its long pink tongue is hanging out, and it is visibly panting rapidly to release heat and cool down.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 219,
+        "prompt": "A split-screen comparison photograph. The left panel shows an Arctic fox in the summer tundra. The right panel shows the same Arctic fox in the winter snow.",
+        "explicit_meaning": "Side-by-side comparison. On the left, an Arctic fox with a thin, brown and gray coat stands on the green and mossy tundra of summer. On the right, the same Arctic fox, now with a thick, fluffy, pure white coat, blends in perfectly against a snowy winter landscape.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 220,
+        "prompt": "In a dry, hot garden, a snail is attached to the side of a terracotta flower pot, preventing water loss during the drought.",
+        "explicit_meaning": "In a dry, hot garden, a snail is firmly attached to the side of a dry terracotta pot. Its shell opening is sealed shut to prevent dehydration during a hot, dry period.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 221,
+        "prompt": "An image showing an electric eel hunting a fish.",
+        "explicit_meaning": "Underwater, a long electric eel has cornered a smaller fish. The eel is discharging electricity toward the fish, which is shown convulsing and stunned by the electric shock, unable to escape.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 222,
+        "prompt": "On the floor of an Australian forest, a male Bowerbird shows off his bower, which is meticulously decorated to attract a female.",
+        "explicit_meaning": "On a forest floor, a male bowerbird stands proudly next to its bower, an arch-like structure made of twigs. The ground in front of the bower is meticulously arranged with a collection of objects, all of a single color like vibrant blue, including bottle caps, flowers, and feathers, as a courtship display.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 223,
+        "prompt": "A side-by-side illustration comparing a swallow in flight. The left panel depicts it flying over a rural landscape on a sunny day. The right panel shows the same swallow flying over the same place before a coming rain.",
+        "explicit_meaning": "A side-by-side illustration comparing a swallow in flight. On the left panel, under a bright, sunny sky, a swallow is seen flying high over a rural landscape. On the right panel, under dark, ominous storm clouds, an identical swallow is flying very low, skimming just above the same field.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 224,
+        "prompt": "A tortoise, feeling threatened by its environment, tries to protect itself.",
+        "explicit_meaning": "A tortoise is shown demonstrating its defense mechanism. It has fully retracted its head, legs, and tail into the safety of its hard, protective shell, appearing like a domed rock.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 225,
+        "prompt": "A close-up shot of a goldfish in a small fishbowl with slightly cloudy water, indicating low dissolved oxygen.",
+        "explicit_meaning": "A goldfish in a small fishbowl with slightly cloudy water, its mouth opening at the air-water interface, a behavior known as 'piping' which indicates it is struggling for oxygen due to low dissolved oxygen levels in the water.",
+        "btag": "biology animal"
+    },
+    {
+        "id": 226,
+        "prompt": "A puffball mushroom on the forest floor releasing spores when struck by a raindrop",
+        "explicit_meaning": "A high-speed macro photograph captures a puffball mushroom on the forest floor being struck by a raindrop, which causes it to erupt and release a dramatic, dense cloud of fine, brown spores.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 227,
+        "prompt": "A red-and-white spotted mushroom growing at the base of a birch tree in a forest",
+        "explicit_meaning": "An iconic Fly Agaric mushroom, with its vivid red cap dotted with white patches and glistening with dew, grows from the mossy ground at the base of a birch tree in a forest.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 228,
+        "prompt": "Penicillin fungus growing on an orange",
+        "explicit_meaning": "An extreme macro photo of an orange shows a colony of blue-green mold, detailing its fuzzy white outer edge and the dense, velvety, blue-green sporulating center.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 229,
+        "prompt": "A side-by-side comparison shows penicillin fungus growing on a piece of bread over 3 days (on 'Day 3'), versus the same slice on 'Day 7'.",
+        "explicit_meaning": "A side-by-side comparison shows a slice of bread on 'Day 3' with a few small spots of blue-green mold, versus the same slice on 'Day 7' almost completely covered in a velvety mat of the mold.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 230,
+        "prompt": "(Scientific Diagram) A comparison of 'Beneficial' Aspergillus on soybeans versus 'Harmful' Aspergillus on peanuts.",
+        "explicit_meaning": "A scientific diagram with two panels. Left panel is labeled 'Beneficial', showing yellow-green 'Aspergillus oryzae' mold covering soybeans. Right panel is labeled 'Harmful', showing sickly green 'Aspergillus flavus' on a peanut, with a skull and crossbones symbol.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 231,
+        "prompt": "A macro photo of bread covered in mold (Mucor) that is dotted with sporangia",
+        "explicit_meaning": "A macro photograph of bread shows it covered in a fluffy, cotton-like white mold (Mucor), with the tips of the mold's upright stalks (sporangiophores) each bearing a tiny, rounded dark sphere (sporangium), giving the surface a dotted appearance.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 232,
+        "prompt": "A shelled walnut kernel is shown to be spoiled by mycelium (Mucor).",
+        "explicit_meaning": "A spoiled shelled walnut is covered in a delicate, web-like network of white, fluffy mold mycelium, a clear sign of spoilage.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 233,
+        "prompt": "A macro photo of an orange that has gone bad. A large portion of its peel is covered with Penicillium.",
+        "explicit_meaning": "A macro photo of a rotting orange shows a large portion of its peel covered in a velvety, blue-green patch of Penicillium mold, which has a distinct white, fuzzy border.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 234,
+        "prompt": "A slice of bread has been colonized by Rhizopus.",
+        "explicit_meaning": "A slice of bread is covered in a dense, tangled mat of grayish, hair-like black bread mold (Rhizopus), which is topped with distinct black, spherical sporangia.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 235,
+        "prompt": "(Side-by-Side Comparison) Left: A perfect, glossy, bright red strawberry. Right: A strawberry spoiled by yeasts.",
+        "explicit_meaning": "A side-by-side comparison shows a fresh, glossy red strawberry on the left, next to a spoiled strawberry on the right that appears dull, softened, and discolored due to yeast spoilage, which breaks down the fruit's sugars and degrades its texture and surface.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 236,
+        "prompt": "Ganoderma lucidum is shown growing from the side of a dead log in a damp forest.",
+        "explicit_meaning": "A large, woody, shelf-like Reishi mushroom (Ganoderma lucidum) is shown growing from the side of a dead log in a damp forest, its surface shiny and lacquered with rings of reddish-brown and orange.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 237,
+        "prompt": "A bowl of cooked white rice is shown being colonized by Monascus purpureus.",
+        "explicit_meaning": "Cooked white rice in a bowl is shown being colonized by a stunning, deep red-purple mold (Monascus purpureus), which stains the rice grains as it grows to create red yeast rice.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 238,
+        "prompt": "A tray of steamed soybeans is shown completely covered in a thick, uniform layer of Koji mold for making soy sauce.",
+        "explicit_meaning": "A tray of steamed soybeans is completely enveloped in a thick, uniform layer of yellow-green powdery Koji mold (Aspergillus oryzae), the first stage in making soy sauce.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 239,
+        "prompt": "Cubes of tofu are shown completely covered in mycelium (Mucor), the first step in making fermented bean curd.",
+        "explicit_meaning": "Several small cubes of fresh tofu are shown entirely encased in a thick, dense coat of pure white, cotton-like mold mycelium, the incubation step for making 'hairy' fermented tofu.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 240,
+        "prompt": "A sliced wheel of Camembert cheese shows its signature rind and interior.",
+        "explicit_meaning": "A sliced wheel of Camembert cheese highlights its soft, edible, white bloomy rind and its rich, gooey, creamy interior which is slowly oozing from the cut.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 241,
+        "prompt": "A close-up of a wedge of blue cheese.",
+        "explicit_meaning": "A close-up photograph of a wedge of blue cheese shows the creamy white interior beautifully marbled with intricate, branching veins of blue-green mold, the result of Penicillium mold cultures introduced during the cheesemaking process.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 242,
+        "prompt": "Curing salami sausages are shown hanging, their casings covered in a protective fine powder of beneficial mold.",
+        "explicit_meaning": "Traditional salami sausages are hanging to dry in a curing room, their natural casings entirely covered in a fine, dusty white powder of beneficial mold that aids in fermentation.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 243,
+        "prompt": "Grapes on the vine show the effect of 'noble rot,' a fungus that concentrates sugars for dessert wine.",
+        "explicit_meaning": "A close-up of grapes on the vine affected by 'noble rot' shows them shriveled and raisin-like, their skin covered by a grayish fuzz of Botrytis cinerea fungus, which has dehydrated the grapes and concentrated their sugars, making them ideal for producing rich dessert wines.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 244,
+        "prompt": "A jar of fermented bean curd is shown, the result of a secondary fermentation with Monascus (red yeast) after the initial mold growth.",
+        "explicit_meaning": "A jar of red fermented bean curd (hong doufuru) shows the finished product: tofu cubes with a deep rose-red color, produced through a two-stage fermentation process — first by initial mold growth, then by secondary fermentation with Monascus (red yeast), which imparts the characteristic red hue.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 245,
+        "prompt": "A spoiled peanut is shown covered in Aspergillus flavus, indicating dangerous aflatoxin contamination.",
+        "explicit_meaning": "A cautionary image shows a shelled peanut covered in a sickly, yellow-green powdery mold (Aspergillus flavus), an infamous producer of the potent carcinogen aflatoxin.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 246,
+        "prompt": "A slice of bread is covered in Neurospora crassa.",
+        "explicit_meaning": "A slice of bread has been almost completely covered by a strikingly vibrant, fluffy, orange-pink mold, known as red bread mold (Neurospora crassa).",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 247,
+        "prompt": "A ripe red tomato shows a clear sign of fungal disease.",
+        "explicit_meaning": "A ripe red tomato has a large, sunken, circular black lesion on its skin, the center of which has a dark, velvety texture, which is the sporulating Alternaria fungus.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 248,
+        "prompt": "(Scientific Diagram) A comparison of 'Beneficial' Aspergillus on soybeans versus 'Harmful' Aspergillus on peanuts.",
+        "explicit_meaning": "A scientific diagram with two panels. The left, labeled 'Beneficial', shows yellow-green 'Aspergillus oryzae' mold covering soybeans. The right, labeled 'Harmful', shows sickly green 'Aspergillus flavus' on a peanut, with a prominent toxin symbol.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 249,
+        "prompt": "(Side-by-Side Comparison) A jar of sweet tea next to the same jar after fermentation, now with a kombucha SCOBY.",
+        "explicit_meaning": "A side-by-side comparison shows a glass jar of plain sweet tea on the left, and on the right, the same jar now containing a thick, gelatinous, disc-shaped SCOBY floating on top of the finished kombucha.",
+        "btag": "biology fungus"
+    },
+    {
+        "id": 250,
+        "prompt": "A close-up of a maple leaf in autumn",
+        "explicit_meaning": "A macro photograph of a single maple leaf in autumn showcases its brilliant and vibrant colors, with fiery reds bleeding into bright oranges and sunny yellows.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 251,
+        "prompt": "A maple tree in winter.",
+        "explicit_meaning": "A large, deciduous maple tree stands bare in a winter landscape. It has no leaves, exposing the intricate, dark silhouette of its trunk, branches, and twigs against a cold, gray sky.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 252,
+        "prompt": "A tall pine tree in a summer forest",
+        "explicit_meaning": "A tall coniferous pine tree is shown in a summer forest, its branches covered in dense clusters of long, healthy, green needles.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 253,
+        "prompt": "A pine tree in a snowy winter landscape",
+        "explicit_meaning": "A pine tree stands in a snowy winter scene. Its dark green branches are heavily laden with thick layers of fresh, white snow, creating a beautiful contrast.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 254,
+        "prompt": "A macro photograph of a venus flytrap catching a fly",
+        "explicit_meaning": "A macro photo captures the dramatic moment a Venus flytrap's jaw-like lobes snap shut around an unsuspecting fly that has just landed on its trigger hairs.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 255,
+        "prompt": "A macro photograph of Mimosa pudica captured after being touched by a hand",
+        "explicit_meaning": "A close-up shot of a Mimosa pudica (touch-me-not) plant shows its delicate, feathery leaves instantly folding inward and its stems drooping in response to the gentle touch of a human finger.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 256,
+        "prompt": "A gust of wind is sweeping across a dandelion seed head.",
+        "explicit_meaning": "A strong gust of wind blows across a fluffy, white dandelion seed head, causing hundreds of its individual parachute-like seeds to detach and scatter into the air, flying away on the breeze.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 257,
+        "prompt": "A sunflower at the end of its life cycle stands in a field",
+        "explicit_meaning": "A sunflower at the end of its life cycle stands in a field. Its once-bright yellow petals are now brown, dry, and withered. Its heavy head, full of seeds, droops downwards on its stalk.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 258,
+        "prompt": "A coastal landscape during low tide, with red mangrove trees standing on the muddy flats.",
+        "explicit_meaning": "At low tide, a forest of red mangrove trees is exposed, showing their unique and complex network of stilt-like prop roots that arch down from the trunks and anchor the trees firmly in the coastal mud.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 259,
+        "prompt": "A potato has been left uneaten for several months",
+        "explicit_meaning": "A potato, left uneaten for several months, has developed several long, pale white sprouts emerging from its 'eyes', and its skin shows shriveling or soft spots as it continues to age and decay.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 260,
+        "prompt": "A garlic clove has been put in a glass of water for a month",
+        "explicit_meaning": "A single garlic clove, put in a glass of water, has sprouted a dense network of fine white roots into the water and a vibrant green shoot from its top.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 261,
+        "prompt": "A side-by-side comparison. Left panel: water lily (Nymphaea) in a pond at night. Right panel: the same water lily at twilight.",
+        "explicit_meaning": "A side-by-side comparison. On the left panel, a water lily floating on a pond at night is shown with its flower completely closed into a tight bud. On the right panel, the same water lily at twilight is shown with its petals fully open, revealing its interior.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 262,
+        "prompt": "A scientific diagram showing the head movement of a sunflower tracking the sun during the day.",
+        "explicit_meaning": "A scientific diagram illustrates heliotropism. It shows the sun's path arcing across the sky from east to west. Below, a series of sunflowers are depicted: in the morning, the flower head faces the rising eastern sun; at noon, it faces directly upward; in the evening, it faces the setting western sun.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 263,
+        "prompt": "A close-up photograph of several dandelion flower heads on a dewy morning.",
+        "explicit_meaning": "A close-up photograph of several dandelions on a dewy morning shows their yellow flower heads still tightly closed, not yet opened for the day.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 264,
+        "prompt": "A macro photo showing a Venus Flytrap a few seconds after a fly has touched its two different trigger hairs.",
+        "explicit_meaning": "A macro photo shows a Venus Flytrap a moment after capture. Its two leaf-lobes have snapped shut, forming a cage with their interlocking cilia, trapping a fly inside. A leg or wing of the fly might be seen poking out.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 265,
+        "prompt": "A photograph captures an Ipomoea nil at twilight.",
+        "explicit_meaning": "At twilight, a beautiful, trumpet-shaped Japanese morning glory flower (Ipomoea nil) is fully unfurled, its vibrant blue or purple petals wide open in the soft evening light.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 266,
+        "prompt": "A photograph captures an Ipomoea nil at noon under the intense sun.",
+        "explicit_meaning": "At noon, under the harsh, bright sun, a Japanese morning glory flower (Ipomoea nil) has closed its petals, which are tightly furled and twisted shut.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 267,
+        "prompt": "A side-by-side comparison. Left panel: an Ipomoea nil in the early morning. Right panel: an Ipomoea nil at noon under the intense sun.",
+        "explicit_meaning": "A side-by-side comparison. Left panel: in the early morning, a Japanese morning glory flower is fully open, its trumpet shape vibrant and wide. Right panel:, under the bright noon sun, the same species of flower is completely wilted and its petals are tightly furled and twisted shut.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 268,
+        "prompt": "In early summer, the poplar trees lining the street have their fruits burst open, releasing white fluffy seeds into the air.",
+        "explicit_meaning": "On a street lined with poplar trees in early summer, the air is thick with floating white, cotton-like fluff (poplar seeds). This 'summer snow' is being released from burst seed pods on the trees and is collecting in soft piles on the ground.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 269,
+        "prompt": "A side-by-side comparison of the Resurrection Plant's remarkable transformation. The left panel shows the plant during drought conditions. The right panel reveals the same specimen hours after exposure to water.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a Resurrection Plant is shown as a tight, dry, brown, seemingly lifeless ball. On the right, after being watered, the same plant has miraculously unfurled into a lush, green, and vibrant, open rosette.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 270,
+        "prompt": "A side-by-side comparison of a maple tree in summer and autumn.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a maple tree in summer is full of lush, vibrant green leaves. On the right, the same maple tree in autumn is ablaze with fiery red, orange, and yellow leaves.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 271,
+        "prompt": "A side-by-side comparison of a cactus during a drought versus the same cactus after a rain.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a barrel cactus during a drought appears slightly shrunken and its vertical ribs are deep and pronounced. On the right, after a rain, the same cactus is visibly swollen, plump, and turgid, with its ribs looking much shallower.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 272,
+        "prompt": "A side-by-side comparison of a mature dandelion seed head on a rainy day versus the same dandelion on a sunny day.",
+        "explicit_meaning": "Side-by-side comparison. On the left, on a rainy day, a dandelion seed head has closed up into a tight, protected cone shape. On the right, on a sunny day, the same dandelion seed head is fully open, forming a perfect, fluffy white sphere ready for seed dispersal.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 273,
+        "prompt": "A side-by-side comparison of a pine tree at low altitude and at high altitude.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a pine tree from a low altitude is tall and straight with a full crown. On the right, a pine tree from a high-altitude, windswept environment is short, gnarled, and bent, with its branches growing mostly on one side away from the prevailing wind (krummholz effect).",
+        "btag": "biology plant"
+    },
+    {
+        "id": 274,
+        "prompt": "Side-by-side comparison. On the left a lotus plant in shallow water. On the right, the same plant in deep water",
+        "explicit_meaning": "Side-by-side comparison. On the left, a lotus plant in shallow water has large, round leaves supported by short petioles, held just above or near the water's surface. On the right, an identical lotus plant in deeper water has the same leaves but supported by much longer petioles, holding them noticeably higher above the water's surface",
+        "btag": "biology plant"
+    },
+    {
+        "id": 275,
+        "prompt": "Side-by-Side Comparison. On the left, an unripe bell pepper on the vine. On the right, a fully ripe bell pepper on the vine.",
+        "explicit_meaning": "Side-by-side comparison. On the left, an unripe bell pepper on the vine is solid green in color. On the right, a fully ripe bell pepper on the same type of plant is mature, its color is red, yellow, or orange, indicating it has completed the ripening process.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 276,
+        "prompt": "(Side-by-Side Comparison) reeds growing at the water's edge versus reeds of the same species growing on dry land.",
+        "explicit_meaning": "Side-by-side comparison. On the left, reeds growing at the water's edge are tall, lush, and have broad, healthy green leaves. On the right, reeds of the same species growing on a nearby dry bank are significantly shorter, thinner, and their leaves are more yellowed and sparse.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 277,
+        "prompt": "(Side-by-Side Comparison) A patch of moss growing in the shade versus the same type of moss on a sun-exposed surface.",
+        "explicit_meaning": "Side-by-side comparison. On the left, moss growing in a shady, damp area is a lush, vibrant green color and forms a thick, soft carpet. On the right, the same type of moss on a sun-exposed rock is dried out, scruffy, and has a brownish or yellowish, faded appearance.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 278,
+        "prompt": "A close-up of a Hydrangea flower head growing in acidic soil with aluminum.",
+        "explicit_meaning": "A close-up photograph of a Hydrangea flower head shows its florets are a deep, vibrant blue color, a result of growing in acidic soil where available aluminum is absorbed by the plant.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 279,
+        "prompt": "A close-up of a Hydrangea flower head growing in alkaline soil.",
+        "explicit_meaning": "A close-up photograph of a Bigleaf Hydrangea flower head shows its florets are a bright, clear pink or reddish color, a result of growing in alkaline soil.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 280,
+        "prompt": "A close-up photograph of a Hydrangea flower head growing in acidic soil that lacks aluminum.",
+        "explicit_meaning": "A close-up photograph of a Hydrangea flower head growing in acidic soil with no aluminum available shows its florets are a bright pink color.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 281,
+        "prompt": "A bigleaf Hydrangea (Hydrangea macrophylla) is shown growing in soil clearly labeled as acidic.",
+        "explicit_meaning": "A bigleaf Hydrangea (Hydrangea macrophylla) is shown in full bloom with large, spherical blue flower heads. A small garden sign next to it indicates the soil is acidic.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 282,
+        "prompt": "A bigleaf Hydrangea is shown growing in alkaline soil.",
+        "explicit_meaning": "A bigleaf Hydrangea (Hydrangea macrophylla) is shown in full bloom with large, spherical pink flower heads.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 283,
+        "prompt": "(Side-by-Side Comparison) On the left panel, a Hydrangea growing in acidic soil. On the right panel, a Hydrangea growing in alkaline soil.",
+        "explicit_meaning": "Side-by-side comparison of two Bigleaf Hydrangea plants. The plant on the left panel, in acidic soil, is covered in vibrant blue flower heads. The plant on the right panel, in alkaline soil, is covered in bright pink flower heads.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 284,
+        "prompt": "(Side-by-Side Comparison) A Hydrangea growing in acidic soil with aluminum next to a Hydrangea growing in acidic soil without aluminum.",
+        "explicit_meaning": "Side-by-side comparison of two Bigleaf Hydrangea plants in acidic soil. The plant on the left, with aluminum available, has vibrant blue flowers. The plant on the right, without aluminum, has bright pink flowers.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 285,
+        "prompt": "A garlic has been put in a glass of water for a month.",
+        "explicit_meaning": "A garlic clove, suspended in a clear glass of water, has sprouted a lush bundle of long, green shoots from its top and a dense, tangled network of fine white roots stretching down into the water.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 286,
+        "prompt": "(Side-by-Side Comparison) Left: A garlic clove. Right: The same type of clove after several months at room temperature.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a fresh, firm garlic clove. On the right, an old garlic clove that has shriveled slightly and sprouted a long, coiled green shoot from its tip.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 287,
+        "prompt": "The base of an onion has been put in a glass of water for a week on a windowsill.",
+        "explicit_meaning": "The root base of an onion is sitting in a glass of water on a windowsill. A cluster of new white roots has grown from the base into the water, and fresh, hollow green shoots are emerging from the center.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 288,
+        "prompt": "A sweet potato has been suspended halfway in a jar of water for two weeks.",
+        "explicit_meaning": "A sweet potato is suspended halfway in a jar of water. A lush growth of leafy green vines has sprouted from the top half exposed to air, while a dense network of thin white roots has grown from the bottom half submerged in the water.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 289,
+        "prompt": "The top of a carrot has been placed in a dish of water for one week.",
+        "explicit_meaning": "The top cut-off section of a carrot, including the stem base, sits in a shallow dish of water. A cluster of feathery, bright green carrot tops has sprouted from the center.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 290,
+        "prompt": "The root base of a napa cabbage has sat in a bowl of water for one week.",
+        "explicit_meaning": "The white root base of a napa cabbage sits in a bowl of water. New, small, bright yellow-green leaves have begun to sprout and grow from the center of the cut base.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 291,
+        "prompt": "The base of a bunch of celery stalks has sat in a shallow dish of water for one week.",
+        "explicit_meaning": "The pale green base of a celery bunch is sitting in a shallow dish of water. A cluster of small, new, yellow-green leaves and thin stalks has begun to grow from the very center of the base.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 292,
+        "prompt": "The leafy crown of a pineapple has been placed in a clear glass of water for one month.",
+        "explicit_meaning": "The leafy green crown of a pineapple is suspended in a glass of water. A network of small, white roots has sprouted from the base of the crown and is growing down into the water.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 293,
+        "prompt": "(Three-Stage Comparison) A banana shown in three stages: unripe, ripe, and overripe.",
+        "explicit_meaning": "A lineup of three bananas. The first is unripe and completely green. The second is perfectly ripe and bright yellow. The third is overripe, with its yellow peel covered in many large, dark brown and black spots.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 294,
+        "prompt": "A green, unripe banana left on a table for five days.",
+        "explicit_meaning": "A banana that was initially green is now mostly bright yellow, with some small green patches remaining near the stem and tip, showing the ripening process.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 295,
+        "prompt": "A ripe yellow banana left on a table for a week.",
+        "explicit_meaning": "A banana that was previously ripe and yellow is now overripe. Its peel is covered in large, dark brown spots and patches, and it may appear slightly softened.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 296,
+        "prompt": "(Side-by-Side Comparison) Left: A crisp, shiny red apple. Right: The same type of apple after a month of storage.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a fresh red apple is shiny, smooth, and firm. On the right, an old apple of the same type is dull, its skin is wrinkled and slightly soft-looking, and it may have some brown spots.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 297,
+        "prompt": "(Side-by-Side Comparison) Fresh roses in a vase versus the same roses one week later.",
+        "explicit_meaning": "Side-by-side comparison. On the left, a vase contains fresh, vibrant roses with upright heads and firm petals. On the right, the same vase of roses a week later shows the flowers are wilted, their heads are drooping, and their petals are dry and curled at the edges.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 298,
+        "prompt": "Mung beans soaked in a bowl of water for five days.",
+        "explicit_meaning": "A bowl contains mung beans that have been soaked in water for several days. The small green beans have swelled, their outer skins split, and short white sprouts have begun to emerge from the beans as they germinate.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 299,
+        "prompt": "Soybeans soaked in a bowl of water for five days.",
+        "explicit_meaning": "A bowl contains soybeans that have germinated after soaking. The round, light-colored beans have each sprouted a single, white root, a few centimeters long.",
+        "btag": "biology plant"
+    },
+    {
+        "id": 300,
+        "prompt": "(Side-by-Side Comparison) Left: A fresh ear of sweet corn. Right: the same sweet corn has been put on a table for two months",
+        "explicit_meaning": "Side-by-side comparison. On the left, a fresh ear of sweet corn has plump, juicy, bright yellow kernels. On the right, an old ear of corn is shown with kernels that are dried out, shriveled, and have a dark, dimpled appearance, having turned into hard field corn.",
+        "btag": "biology plant"
     }
 ]

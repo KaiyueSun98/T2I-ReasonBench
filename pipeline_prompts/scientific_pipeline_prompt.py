@@ -1,6 +1,8 @@
 import requests
 import base64
 import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 import io
 from openai import OpenAI
@@ -9,9 +11,9 @@ import re
 
 
 
-API_KEY = "Your API KEY"
-API_BASE = "Your API Base"
-MODEL = "Your Model Name"
+API_KEY = os.environ["EVAL_API_KEY"]
+API_BASE = os.environ.get("EVAL_API_BASE", "https://api.openai.com/v1")
+MODEL = os.environ.get("EVAL_API_MODEL", "gpt-4o")
 
 
 scientific_pipeline_instruction = """Your task is to transform an abstract scientific scenario into visually accurate, law-driven depiction for a text-to-image generation model. The model won’t infer science, so please describe only the observable phenomena resulting from the prompt’s underlying principles (physics/chemistry/biology/astronomy).  
@@ -84,8 +86,8 @@ def ask(pid,prompt):
 
 if __name__ == "__main__":
     
-    prompts = "../prompts/scientific_reasoning.json"
-    output_json = "./scientific_pipeline_prompts.json"
+    prompts = os.path.join(ROOT, "prompts", "scientific_reasoning.json")
+    output_json = os.path.join(ROOT, "pipeline_prompts", "scientific_pipeline_prompts.json")
 
     
 
@@ -95,8 +97,7 @@ if __name__ == "__main__":
         print("finish loading")
         if isinstance(rewrite, list) and rewrite:  # Check if data is a non-empty list
             last_element = rewrite[-1]  # Get the last element
-            last_id = last_element['id']
-            start = last_id
+            start = len(rewrite)
         else:
             rewrite = []
             start=0
@@ -105,7 +106,7 @@ if __name__ == "__main__":
     with open(prompts, 'r', encoding='utf-8') as f1:
         prompts_json = json.load(f1)
                 
-        for i, prompt_json in enumerate(prompts_json):
+        for i, prompt_json in enumerate(prompts_json[start:], start=start):
             pid = prompt_json['id']
             prompt = prompt_json['prompt']
             # print(pid, prompt)
