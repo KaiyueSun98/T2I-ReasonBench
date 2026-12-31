@@ -18,6 +18,7 @@ This repository is the official implementation of the paper:
 - [Installation](#installation)
 - [Prepare Evaluation Images](#prepare_images)
 - [MLLM-based Evaluation](#mllm_eval)
+- [Leaderboard](#leaderboard)
 - [Citation](#citation)
 
 <a name="overview"></a>
@@ -183,6 +184,43 @@ The conversations with the MLLM are saved in `csv_result/<dimension>/<model_name
 - Entity & Scientific Reasoning: `0.7 R + 0.2 D + 0.1 Q`
 
 The final scores are printed on the last line of the CSV file.
+
+<a name="leaderboard"></a>
+## 🏆 Leaderboard
+
+The full T2I-ReasonBench leaderboard (all 16 models, original and LLM-rewritten prompts, and all three MLLM evaluators) is available in [leaderboard.md](leaderboard.md).
+
+### Gemini-2.5-Pro · Original Prompt
+
+| Rank | Model | Overall | Idiom | Textual | Entity | Scientific |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Nano-Banana | 90.3 | 89.8 | 94.0 | 87.3 | 89.9 |
+| 2 | GPT-Image-1 | 87.8 | 84.1 | 94.4 | 85.7 | 87.1 |
+| 3 | Seedream 4.0 | 84.0 | 84.8 | 94.1 | 73.0 | 84.4 |
+| 4 | Qwen-Image | 67.8 | 62.7 | 77.6 | 61.8 | 69.0 |
+| 5 | HiDream-I1-full | 64.7 | 59.1 | 81.8 | 58.0 | 59.9 |
+| 6 | FLUX.1-schnell | 59.2 | 47.4 | 78.3 | 50.1 | 61.1 |
+| 7 | Bagel | 57.6 | 50.6 | 56.8 | 56.5 | 66.5 |
+| 8 | FLUX.1-dev | 57.1 | 49.3 | 72.1 | 50.5 | 56.3 |
+| 9 | SD-3.5-Large | 55.6 | 44.2 | 68.8 | 50.9 | 58.6 |
+| 10 | SD-3.5-Medium | 52.4 | 39.6 | 68.4 | 47.6 | 54.1 |
+
+### Gemini-2.5-Pro · Pipeline Prompt
+
+| Rank | Model | Overall | Idiom | Textual | Entity | Scientific |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Nano-Banana | 89.9 | 87.7 | 92.7 | 90.2 | 89.1 |
+| 2 | GPT-Image-1 | 89.9 | 87.1 | 92.3 | 90.8 | 89.3 |
+| 3 | Seedream 4.0 | 87.3 | 87.3 | 87.1 | 86.8 | 87.9 |
+| 4 | Qwen-Image | 83.3 | 84.7 | 82.7 | 84.2 | 81.4 |
+| 5 | HiDream-I1-full | 78.1 | 77.0 | 84.6 | 79.6 | 71.0 |
+| 6 | FLUX.1-schnell | 78.0 | 79.9 | 80.5 | 76.6 | 74.9 |
+| 7 | FLUX.1-dev | 76.9 | 77.8 | 80.3 | 75.6 | 74.0 |
+| 8 | SD-3.5-Large | 76.8 | 76.7 | 75.8 | 82.1 | 72.6 |
+| 9 | Bagel | 74.6 | 77.9 | 71.4 | 73.9 | 75.1 |
+| 10 | SD-3.5-Medium | 74.3 | 76.4 | 75.6 | 76.4 | 68.7 |
+
+Scores use a 0–100 scale. Overall is the equal-weight mean of the four category totals. Category totals are weighted means of the component scores: Idiom Interpretation `0.9 R + 0.1 Q`, Textual Image Design `0.7 R + 0.2 T + 0.1 Q`, and Entity & Scientific Reasoning `0.7 R + 0.2 D + 0.1 Q`. For Bagel, original prompts use Thinking mode and pipeline prompts use no Thinking. Full results for Qwen3.5-35B-A3B and Qwen3-VL-32B-Thinking are in [leaderboard.md](leaderboard.md).
 
 <a name="citation"></a>
 ## Citation
